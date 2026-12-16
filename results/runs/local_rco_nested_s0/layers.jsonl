@@ -1,0 +1,112 @@
+{"layer": "layers.00.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 24.07, "bits": 4, "N": 0.021625004708766937, "refined_frac": 0.00011038780212402344, "free_frac": 0.5158693790435791, "refined_gain_pos_frac": 1.0, "odd_frac": 0.00011038780212402344}
+{"layer": "layers.00.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 21.96, "bits": 4, "N": 0.021631352603435516, "refined_frac": 0.0011053085327148438, "free_frac": 0.5137491226196289, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0011053085327148438}
+{"layer": "layers.00.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 4.88, "bits": 4}
+{"layer": "layers.00.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 4.79, "bits": 4}
+{"layer": "layers.00.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 6.09, "bits": 4, "N": 4.3842381273861974e-05, "refined_frac": 0.006825745105743408, "free_frac": 0.5143288969993591, "refined_gain_pos_frac": 1.0, "odd_frac": 0.006825745105743408}
+{"layer": "layers.00.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 6.39, "bits": 3}
+{"layer": "layers.00.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 26.82, "bits": 4, "N": 3.73920357787938e-07, "refined_frac": 0.03653532266616821, "free_frac": 0.5151078701019287, "refined_gain_pos_frac": 1.0, "odd_frac": 0.03653532266616821}
+{"layer": "layers.01.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 22.28, "bits": 4, "N": 0.23588308691978455, "refined_frac": 4.9591064453125e-05, "free_frac": 0.5146884918212891, "refined_gain_pos_frac": 1.0, "odd_frac": 4.9591064453125e-05}
+{"layer": "layers.01.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 22.56, "bits": 4, "N": 0.23642590641975403, "refined_frac": 0.00012874603271484375, "free_frac": 0.5126638412475586, "refined_gain_pos_frac": 1.0, "odd_frac": 0.00012874603271484375}
+{"layer": "layers.01.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.92, "bits": 4, "N": 1.3789415334031219e-06, "refined_frac": 0.03114032745361328, "free_frac": 0.5146427154541016, "refined_gain_pos_frac": 1.0, "odd_frac": 0.03114032745361328}
+{"layer": "layers.01.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 13.25, "bits": 4, "N": 6.92112962497049e-07, "refined_frac": 0.006536722183227539, "free_frac": 0.5129873752593994, "refined_gain_pos_frac": 1.0, "odd_frac": 0.006536722183227539}
+{"layer": "layers.01.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 5.6, "bits": 4, "N": 8.843204705044627e-05, "refined_frac": 0.0038304924964904785, "free_frac": 0.5148158073425293, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0038304924964904785}
+{"layer": "layers.01.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 4.17, "bits": 4}
+{"layer": "layers.01.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 18.8, "bits": 4}
+{"layer": "layers.02.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 17.57, "bits": 4, "N": 0.1898299902677536, "refined_frac": 1.5497207641601562e-05, "free_frac": 0.5137736797332764, "refined_gain_pos_frac": 1.0, "odd_frac": 1.5497207641601562e-05}
+{"layer": "layers.02.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 14.64, "bits": 4}
+{"layer": "layers.02.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 6.89, "bits": 4, "N": 1.930756980073056e-06, "refined_frac": 0.03925132751464844, "free_frac": 0.5137767791748047, "refined_gain_pos_frac": 1.0, "odd_frac": 0.03925132751464844}
+{"layer": "layers.02.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 5.46, "bits": 4, "N": 9.224995665135793e-07, "refined_frac": 0.008103609085083008, "free_frac": 0.5139503479003906, "refined_gain_pos_frac": 1.0, "odd_frac": 0.008103609085083008}
+{"layer": "layers.02.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 8.51, "bits": 3}
+{"layer": "layers.02.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 2.75, "bits": 3}
+{"layer": "layers.02.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 10.2, "bits": 3}
+{"layer": "layers.03.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 9.97, "bits": 4, "N": 0.171986922621727, "refined_frac": 0.00034809112548828125, "free_frac": 0.5128805637359619, "refined_gain_pos_frac": 1.0, "odd_frac": 0.00034809112548828125}
+{"layer": "layers.03.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 6.89, "bits": 4}
+{"layer": "layers.03.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.89, "bits": 4, "N": 3.133562813673052e-06, "refined_frac": 0.19199180603027344, "free_frac": 0.5120716094970703, "refined_gain_pos_frac": 1.0, "odd_frac": 0.19199180603027344}
+{"layer": "layers.03.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.17, "bits": 3}
+{"layer": "layers.03.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 2.94, "bits": 4, "N": 0.0002818591892719269, "refined_frac": 0.0017012953758239746, "free_frac": 0.5148723125457764, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0017012953758239746}
+{"layer": "layers.03.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 3.05, "bits": 4, "N": 4.619068931788206e-05, "refined_frac": 0.014233529567718506, "free_frac": 0.5148099064826965, "refined_gain_pos_frac": 1.0, "odd_frac": 0.014233529567718506}
+{"layer": "layers.03.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 10.15, "bits": 3}
+{"layer": "layers.04.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 10.33, "bits": 4, "N": 0.17089825868606567, "refined_frac": 5.245208740234375e-06, "free_frac": 0.5128719806671143, "refined_gain_pos_frac": 1.0, "odd_frac": 5.245208740234375e-06}
+{"layer": "layers.04.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 7.06, "bits": 4}
+{"layer": "layers.04.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.32, "bits": 3}
+{"layer": "layers.04.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.27, "bits": 3}
+{"layer": "layers.04.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 2.99, "bits": 4, "N": 0.0003581544733606279, "refined_frac": 0.0011135339736938477, "free_frac": 0.5141900777816772, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0011135339736938477}
+{"layer": "layers.04.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 3.06, "bits": 4, "N": 4.745290789287537e-05, "refined_frac": 0.014503657817840576, "free_frac": 0.5140866041183472, "refined_gain_pos_frac": 1.0, "odd_frac": 0.014503657817840576}
+{"layer": "layers.04.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 10.24, "bits": 3}
+{"layer": "layers.05.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 7.95, "bits": 3}
+{"layer": "layers.05.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 7.0, "bits": 4}
+{"layer": "layers.05.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.86, "bits": 4, "N": 8.701597835170105e-06, "refined_frac": 0.03429889678955078, "free_frac": 0.5115175247192383, "refined_gain_pos_frac": 1.0, "odd_frac": 0.03429889678955078}
+{"layer": "layers.05.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.82, "bits": 4, "N": 2.4194002889998956e-06, "refined_frac": 0.078094482421875, "free_frac": 0.5134918689727783, "refined_gain_pos_frac": 1.0, "odd_frac": 0.078094482421875}
+{"layer": "layers.05.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 2.78, "bits": 3}
+{"layer": "layers.05.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 3.05, "bits": 4, "N": 5.598390998784453e-05, "refined_frac": 0.01161259412765503, "free_frac": 0.5140764713287354, "refined_gain_pos_frac": 1.0, "odd_frac": 0.01161259412765503}
+{"layer": "layers.05.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 10.44, "bits": 3}
+{"layer": "layers.06.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 7.89, "bits": 3}
+{"layer": "layers.06.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 7.07, "bits": 4}
+{"layer": "layers.06.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.96, "bits": 4, "N": 1.3487944670487195e-05, "refined_frac": 0.14091110229492188, "free_frac": 0.5112409591674805, "refined_gain_pos_frac": 1.0, "odd_frac": 0.14091110229492188}
+{"layer": "layers.06.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.21, "bits": 3}
+{"layer": "layers.06.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 2.99, "bits": 4, "N": 0.00032575492514297366, "refined_frac": 0.0014600753784179688, "free_frac": 0.5135961771011353, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0014600753784179688}
+{"layer": "layers.06.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 3.09, "bits": 4, "N": 5.743381552747451e-05, "refined_frac": 0.011911571025848389, "free_frac": 0.5136949419975281, "refined_gain_pos_frac": 1.0, "odd_frac": 0.011911571025848389}
+{"layer": "layers.06.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 10.42, "bits": 3}
+{"layer": "layers.07.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 10.44, "bits": 4, "N": 0.08853594958782196, "refined_frac": 0.0003867149353027344, "free_frac": 0.5131244659423828, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0003867149353027344}
+{"layer": "layers.07.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 7.01, "bits": 4}
+{"layer": "layers.07.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.88, "bits": 4, "N": 1.282928315049503e-05, "refined_frac": 0.11659622192382812, "free_frac": 0.5115375518798828, "refined_gain_pos_frac": 1.0, "odd_frac": 0.11659622192382812}
+{"layer": "layers.07.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.09, "bits": 4}
+{"layer": "layers.07.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 3.03, "bits": 4, "N": 0.0003480227314867079, "refined_frac": 0.0015808343887329102, "free_frac": 0.5133980512619019, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0015808343887329102}
+{"layer": "layers.07.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 3.12, "bits": 4, "N": 6.338546518236399e-05, "refined_frac": 0.010765492916107178, "free_frac": 0.5135319232940674, "refined_gain_pos_frac": 1.0, "odd_frac": 0.010765492916107178}
+{"layer": "layers.07.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 10.38, "bits": 3}
+{"layer": "layers.08.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 8.12, "bits": 3}
+{"layer": "layers.08.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 7.82, "bits": 3}
+{"layer": "layers.08.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.18, "bits": 4}
+{"layer": "layers.08.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.07, "bits": 4}
+{"layer": "layers.08.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 3.04, "bits": 4, "N": 0.0004187582526355982, "refined_frac": 0.012525558471679688, "free_frac": 0.5129355192184448, "refined_gain_pos_frac": 1.0, "odd_frac": 0.012525558471679688}
+{"layer": "layers.08.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 2.6, "bits": 4}
+{"layer": "layers.08.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 9.41, "bits": 4}
+{"layer": "layers.09.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 7.94, "bits": 3}
+{"layer": "layers.09.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 7.03, "bits": 4}
+{"layer": "layers.09.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.14, "bits": 4}
+{"layer": "layers.09.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 1.99, "bits": 4}
+{"layer": "layers.09.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 3.05, "bits": 4, "N": 0.0004736711853183806, "refined_frac": 0.01192009449005127, "free_frac": 0.5129711627960205, "refined_gain_pos_frac": 1.0, "odd_frac": 0.01192009449005127}
+{"layer": "layers.09.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 3.1, "bits": 4, "N": 7.817911682650447e-05, "refined_frac": 0.10479187965393066, "free_frac": 0.5139637589454651, "refined_gain_pos_frac": 1.0, "odd_frac": 0.10479187965393066}
+{"layer": "layers.09.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 11.54, "bits": 4, "N": 1.7052186649380019e-06, "refined_frac": 0.30709677934646606, "free_frac": 0.5145073533058167, "refined_gain_pos_frac": 1.0, "odd_frac": 0.30709677934646606}
+{"layer": "layers.10.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 11.91, "bits": 4, "N": 0.1711595058441162, "refined_frac": 0.0005083084106445312, "free_frac": 0.5129339694976807, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0005083084106445312}
+{"layer": "layers.10.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 8.16, "bits": 4}
+{"layer": "layers.10.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.48, "bits": 4}
+{"layer": "layers.10.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.35, "bits": 4}
+{"layer": "layers.10.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 3.59, "bits": 4, "N": 0.0004419728647917509, "refined_frac": 0.0016846656799316406, "free_frac": 0.5131831765174866, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0016846656799316406}
+{"layer": "layers.10.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 2.8, "bits": 4}
+{"layer": "layers.10.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 10.37, "bits": 4}
+{"layer": "layers.11.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 10.46, "bits": 4, "N": 0.1648922562599182, "refined_frac": 0.0012786388397216797, "free_frac": 0.5129430294036865, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0012786388397216797}
+{"layer": "layers.11.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 7.06, "bits": 4}
+{"layer": "layers.11.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.14, "bits": 4}
+{"layer": "layers.11.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.24, "bits": 3}
+{"layer": "layers.11.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 2.5, "bits": 4}
+{"layer": "layers.11.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 3.0, "bits": 4, "N": 9.723994298838079e-05, "refined_frac": 0.010207653045654297, "free_frac": 0.5136688351631165, "refined_gain_pos_frac": 1.0, "odd_frac": 0.010207653045654297}
+{"layer": "layers.11.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 9.47, "bits": 4}
+{"layer": "layers.12.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 10.54, "bits": 4, "N": 0.17192484438419342, "refined_frac": 0.000286102294921875, "free_frac": 0.5125677585601807, "refined_gain_pos_frac": 1.0, "odd_frac": 0.000286102294921875}
+{"layer": "layers.12.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 7.15, "bits": 4}
+{"layer": "layers.12.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.89, "bits": 4, "N": 9.350991604151204e-06, "refined_frac": 0.04567527770996094, "free_frac": 0.5115327835083008, "refined_gain_pos_frac": 1.0, "odd_frac": 0.04567527770996094}
+{"layer": "layers.12.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.87, "bits": 4, "N": 4.495056145970011e-06, "refined_frac": 0.008416175842285156, "free_frac": 0.5120491981506348, "refined_gain_pos_frac": 1.0, "odd_frac": 0.008416175842285156}
+{"layer": "layers.12.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 3.0, "bits": 4, "N": 0.0002720698539633304, "refined_frac": 0.03879082202911377, "free_frac": 0.5137510299682617, "refined_gain_pos_frac": 1.0, "odd_frac": 0.03879082202911377}
+{"layer": "layers.12.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 2.54, "bits": 4}
+{"layer": "layers.12.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 9.53, "bits": 4}
+{"layer": "layers.13.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 10.52, "bits": 4, "N": 0.17414283752441406, "refined_frac": 0.00157928466796875, "free_frac": 0.5128755569458008, "refined_gain_pos_frac": 1.0, "odd_frac": 0.00157928466796875}
+{"layer": "layers.13.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 10.27, "bits": 4, "N": 0.17473037540912628, "refined_frac": 0.0005207061767578125, "free_frac": 0.5123701095581055, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0005207061767578125}
+{"layer": "layers.13.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.24, "bits": 4}
+{"layer": "layers.13.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.83, "bits": 4, "N": 5.964713636785746e-06, "refined_frac": 0.007363796234130859, "free_frac": 0.512718915939331, "refined_gain_pos_frac": 1.0, "odd_frac": 0.007363796234130859}
+{"layer": "layers.13.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 2.55, "bits": 4}
+{"layer": "layers.13.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 2.48, "bits": 4}
+{"layer": "layers.13.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 9.54, "bits": 4}
+{"layer": "layers.14.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 10.3, "bits": 4, "N": 0.11625862121582031, "refined_frac": 0.00010991096496582031, "free_frac": 0.5117092132568359, "refined_gain_pos_frac": 1.0, "odd_frac": 0.00010991096496582031}
+{"layer": "layers.14.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 6.88, "bits": 4}
+{"layer": "layers.14.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.86, "bits": 4, "N": 1.4219362128642388e-05, "refined_frac": 0.026029586791992188, "free_frac": 0.5120525360107422, "refined_gain_pos_frac": 1.0, "odd_frac": 0.026029586791992188}
+{"layer": "layers.14.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.24, "bits": 3}
+{"layer": "layers.14.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 2.71, "bits": 3}
+{"layer": "layers.14.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 3.02, "bits": 4, "N": 0.0001958553766598925, "refined_frac": 0.0043721795082092285, "free_frac": 0.5142361521720886, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0043721795082092285}
+{"layer": "layers.14.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 9.71, "bits": 4}
+{"layer": "layers.15.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 10.06, "bits": 4, "N": 0.15320298075675964, "refined_frac": 0.0016269683837890625, "free_frac": 0.5122785568237305, "refined_gain_pos_frac": 1.0, "odd_frac": 0.0016269683837890625}
+{"layer": "layers.15.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 6.78, "bits": 4}
+{"layer": "layers.15.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.07, "bits": 4}
+{"layer": "layers.15.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 2.01, "bits": 4}
+{"layer": "layers.15.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 2.98, "bits": 4, "N": 0.0004545834381133318, "refined_frac": 0.11909657716751099, "free_frac": 0.5137789845466614, "refined_gain_pos_frac": 1.0, "odd_frac": 0.11909657716751099}
+{"layer": "layers.15.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 3.01, "bits": 4, "N": 0.000464284501504153, "refined_frac": 0.010174274444580078, "free_frac": 0.5136460065841675, "refined_gain_pos_frac": 1.0, "odd_frac": 0.010174274444580078}
+{"layer": "layers.15.mlp.down_proj", "d_out": 2048, "d_in": 8192, "wall": 10.06, "bits": 4}

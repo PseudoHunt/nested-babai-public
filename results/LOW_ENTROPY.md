@@ -9,6 +9,7 @@ FP16: wiki2 9.751, c4-new 14.021.
 | `local_w3_rtn_s0` | 3-bit, RTN scales (no search) | 13.821 | 25.672 | 2.589 | 2.737 | 2.782 |
 | `local_C_l0.0759_s0` | nested 3->4, 1% refined | 11.735 | 19.456 | 2.882 | 3.031 | 3.086 |
 | `local_C_p8_s0` | nested 3->4, 8% refined | 11.276 | 18.298 | 3.166 | 3.315 | 3.361 |
+| `local_rco_nested_s0` | RCO per layer: 3-bit, nested 3->4 at three levels, or 4-bit (`allocation.json`) | 10.989 | 17.713 | 3.152 | 3.302 | 3.343 |
 | `local_w4_rtn_s0` | 4-bit, RTN scales (no search) | 11.091 | 19.336 | 3.618 | 3.775 | 3.801 |
 | `local_w4_step1.4_s0` | 4-bit, searched scales widened 1.4x | 10.943 | 17.361 | 3.232 | 3.389 | 3.427 |
 | `local_w4_ra1.36_s0` | 4-bit, 1.36x step + bit-counting nested rule | 10.988 | 17.590 | 3.227 | 3.383 | 3.422 |
@@ -19,3 +20,5 @@ Notes
 - The 1.4x step and the 8% nested run are not at equal entropy (3.232 vs 3.166), so their PPL gap overstates the difference.
 - The 1.4x factor came from a weight-rounding-error test, not from PPL. The bit-counting rule gave no gain at about equal entropy.
 - One seed per run; small PPL differences (a few hundredths) are not conclusive.
+- `local_rco_nested_s0` had the 8% nested run's ideal bpw (3.315) as its budget. Search used wikitext2 train text only (`search_log.txt`).
+  It is not at equal entropy with the 1.4x step run (3.152 vs 3.232).

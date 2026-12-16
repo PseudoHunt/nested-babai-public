@@ -1,0 +1,42 @@
+entropy budget (ideal bpw): 3.314558705684655
+DB done Wed Dec 16 17:16:51 UTC 2026
+waiting for GPU
+112 tensors, 5 options; all-option mean ideal bpw: {'n3_l076': 3.031, 'n3_l025': 3.314, 'n3_l010': 3.617, 'w4': 3.876, 'w3': 2.966}
+uniform n3_l076 {'kl': 0.17316509038209915, 'ideal_bpw': 3.0307814673003755, 'huffman_bpw': 3.085760958235839, 'code_entropy': 2.882336600988414}
+uniform n3_l025 {'kl': 0.1431955937296152, 'ideal_bpw': 3.313638316745256, 'huffman_bpw': 3.359760514621077, 'code_entropy': 3.1651934504332946}
+uniform n3_l010 {'kl': 0.11551369912922382, 'ideal_bpw': 3.6173618396880194, 'huffman_bpw': 3.653719196031833, 'code_entropy': 3.468916973376059}
+uniform w4 {'kl': 0.06684168335050344, 'ideal_bpw': 3.8756266948274023, 'huffman_bpw': 3.9027929758203435, 'code_entropy': 3.719369328515441}
+uniform w3 {'kl': 0.18525295332074165, 'ideal_bpw': 2.9657095849050235, 'huffman_bpw': 2.9964706609989036, 'code_entropy': 2.817268401749043}
+surrogate 149s
+B3.315 DP-surrogate {'kl': 0.12465922115370631, 'ideal_bpw': 3.3135992403171786, 'huffman_bpw': 3.3539318021001483, 'code_entropy': 3.1630248192566817}
+B3.315 step 1 tau 0.970 KL 0.1187 budget err 0.0e+00 3s
+B3.315 step 10 tau 0.736 KL 0.1373 budget err 4.4e-16 30s
+B3.315 step 20 tau 0.541 KL 0.1383 budget err 4.4e-16 59s
+B3.315 step 30 tau 0.398 KL 0.1261 budget err 0.0e+00 89s
+B3.315 step 40 tau 0.293 KL 0.1266 budget err 4.4e-16 119s
+B3.315 step 50 tau 0.215 KL 0.1436 budget err 4.4e-16 148s
+B3.315 step 60 tau 0.158 KL 0.1397 budget err 0.0e+00 178s
+B3.315 step 70 tau 0.117 KL 0.1206 budget err 4.4e-16 207s
+B3.315 step 80 tau 0.086 KL 0.1221 budget err 0.0e+00 237s
+B3.315 step 90 tau 0.063 KL 0.1454 budget err 0.0e+00 266s
+B3.315 step 100 tau 0.046 KL 0.1401 budget err 4.4e-16 295s
+B3.315 step 110 tau 0.034 KL 0.1173 budget err 0.0e+00 325s
+B3.315 step 120 tau 0.025 KL 0.1233 budget err 4.4e-16 354s
+B3.315 step 130 tau 0.018 KL 0.1115 budget err 0.0e+00 383s
+B3.315 step 140 tau 0.014 KL 0.1259 budget err 4.4e-16 412s
+B3.315 step 150 tau 0.010 KL 0.1158 budget err 0.0e+00 441s
+B3.315 RCO {'kl': 0.11870041443035007, 'ideal_bpw': 3.303441539585033, 'huffman_bpw': 3.3440375800790454, 'code_entropy': 3.152614920995829}
+B3.315 dp_surrogate {'n3_l076': 25, 'n3_l025': 21, 'n3_l010': 18, 'w4': 37, 'w3': 11}
+B3.315 rco {'n3_l076': 23, 'n3_l025': 17, 'n3_l010': 10, 'w4': 40, 'w3': 22}
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 3.9202165274784484,
+ "ideal_bpw": 3.302438449859147,
+ "huffman_bpw": 3.3432436184636476,
+ "refined_frac": 0.0138735791732525,
+ "free_frac": 0.23862761772912125
+}
+zero-shot performance
+{'wikitext2': 10.989, 'c4-new': 17.713, 'time': 1416.206}
+RCO_DONE
