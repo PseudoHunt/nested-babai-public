@@ -1,0 +1,5 @@
+[{"name":"x1.0","w_bits":4,"lam":null,"scale_mult":1.0},
+ {"name":"x1.2","w_bits":4,"lam":null,"scale_mult":1.2},
+ {"name":"x1.6","w_bits":4,"lam":null,"scale_mult":1.6},
+ {"name":"x1.8","w_bits":4,"lam":null,"scale_mult":1.8},
+ {"name":"x1.4","w_bits":4,"lam":null,"scale_mult":1.4}]

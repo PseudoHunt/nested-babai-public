@@ -29,6 +29,9 @@ See `HANDOFF.md` §1 (environment: torch 2.6.0+cu124, transformers 4.53.0, datas
 directory whose path contains lowercase `llama`; edit `env.sh`) and §2 (run order). Each run is
 `scripts/run.sh TAG SEED WBITS [--nested_arm ...]`, ≈ 20 min quant + 3 min eval on one A100 40 GB.
 
+## Step-width RCO
+Choosing step widths of a 4-bit grid under a fixed entropy budget: see `STEP_RCO.md` (one command: `scripts/run_step_rco.sh`).
+
 ## License
 `turboboa/` is Samsung Labs' TurboBoA under CC BY-NC 4.0 (non-commercial, attribution). The license for the additions in
 this repository (`scripts/`, the nested patch, results) has not been set yet — all rights reserved until it is.

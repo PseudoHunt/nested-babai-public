@@ -4,3 +4,5 @@ results/runs/*/layers.*.npz
 results/fisher/*.pt
 __pycache__/
 *.pyc
+results/step_rco*/
+step_rco.log

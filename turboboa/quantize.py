@@ -1,3 +1,4 @@
+import contextlib
 import functools
 import json
 import os
@@ -38,6 +39,12 @@ def turboboa_fwrd(llm, calib_data, qconfigs, turboboa_opts: dict, hyperparams: d
         
         fp_layers = find_layers(transformer_block)
 
+        if i < getattr(args, 'start_block', 0):
+            skip_block(args, i, transformer_block, fp_layers, quant_inps, fp_inps, block_kwargs, turboboa_opts['block_v'])
+            transformer_blocks[i] = transformer_block.cpu()
+            cleanup_memory(verbose=False)
+            continue
+
         wrappers = {}
         for name, fp_layer in fp_layers.items():
             wrappers[name] = TurboBoA(fp_layer, turboboa_opts, hyperparams)
@@ -53,18 +60,31 @@ def turboboa_fwrd(llm, calib_data, qconfigs, turboboa_opts: dict, hyperparams: d
                 elif args.nested_arm == 'D':
                     wrappers[name].nested_fisher = F
 
-        # compute Hessians
-        block_v = turboboa_opts['block_v']
-        if ngpus > 1:
-            fp_inps = compute_Hessian_multigpu(transformer_block, n_heads, n_kv_heads, head_dim, wrappers, quant_inps, fp_inps, block_kwargs, block_v, rotary_matrix)
-        else:
-            fp_inps = compute_Hessian(transformer_block, n_heads, n_kv_heads, head_dim, wrappers, quant_inps, fp_inps, block_kwargs, block_v, rotary_matrix)
+        # compute Hessians (NB_GPU_LOCK: runs sharing one GPU take turns on this memory-heavy stage)
+        with gpu_lock():
+            block_v = turboboa_opts['block_v']
+            if ngpus > 1:
+                fp_inps = compute_Hessian_multigpu(transformer_block, n_heads, n_kv_heads, head_dim, wrappers, quant_inps, fp_inps, block_kwargs, block_v, rotary_matrix)
+            else:
+                fp_inps = compute_Hessian(transformer_block, n_heads, n_kv_heads, head_dim, wrappers, quant_inps, fp_inps, block_kwargs, block_v, rotary_matrix)
+            cleanup_memory(verbose=False)
 
         # quantize
         for name in fp_layers:
             print('-' * 50)
             print(f">>> Layer: {name}")
             t0 = time.time()
+            if getattr(args, 'rco_db_options', None):
+                solve_all_options(args, i, name, wrappers[name], qconfigs)
+                continue
+            if getattr(args, 'layer_options', None):
+                with open(args.layer_options) as f:
+                    set_option(wrappers[name], json.load(f)[f"layers.{i:02d}.{name}"], qconfigs)
+            if getattr(args, 'rate_kappa', None) is not None:
+                ref = np.load(os.path.join(args.rate_ref, f"layers.{i:02d}.{name}.npz"))
+                assert int(ref["bits"]) == qconfigs["w_bits"]
+                cnt = np.bincount(ref["codes"].reshape(-1), minlength=2 ** qconfigs["w_bits"]).astype(np.float64) + 1
+                wrappers[name].rate_ref = (torch.tensor(-np.log2(cnt / cnt.sum()), dtype=torch.float32, device=dev), torch.tensor(ref["scale"], device=dev))
             wrappers[name].quant(args.print_memory_usage)
             wrappers[name].free()
             if getattr(args, 'dump_dir', None):
@@ -391,3 +411,69 @@ def save_layer_dump(args, block_idx, name, dump, wall):
         f.write(json.dumps(row) + "\n")
     if 'refined_frac' in row:
         print(f"    refined {100*row['refined_frac']:.3f}%  free {100*row['free_frac']:.1f}%  N={row['N']:.4g}  {wall:.1f}s")
+
+
+# ----------------------------------------------------------------------------- per-layer options (RCO)
+def set_option(wrapper, opt, qconfigs):
+    """opt: {name, w_bits, lam[, scale_mult, block_rows]}; lam None => native w_bits grid, else nested arm C at that lambda."""
+    from quantizers.nested import NestedRounder
+    wrapper.quantizer = MinMaxQuantizer()
+    wrapper.quantizer.configure(opt["w_bits"], per_channel=True, group_size=qconfigs["group_size"], sym=qconfigs["w_sym"], mse=False)
+    wrapper.quantizer.find_params(wrapper.layer.weight.data)
+    wrapper.nested = NestedRounder("C", lam=opt["lam"]) if opt["lam"] is not None else None
+    # step width: one multiplier, or one per block of rows ("scale_mult": [..], "block_rows": n)
+    m = opt.get("scale_mult")
+    if isinstance(m, list):
+        d_out = wrapper.layer.weight.shape[0]
+        m = torch.tensor(m, dtype=torch.float32, device=wrapper.layer.weight.device).repeat_interleave(opt["block_rows"])[:d_out]
+        assert m.numel() == d_out
+    wrapper.scale_mult = m
+
+
+def solve_all_options(args, block_idx, name, wrapper, qconfigs):
+    """Solve one layer once per option from identical (W, H_in, H_out, dXXT). The last option's weights stay in place."""
+    import copy
+    with open(args.rco_db_options) as f:
+        options = json.load(f)
+    W0 = wrapper.layer.weight.data.clone()
+    hess = (wrapper.H_in, wrapper.H_out, wrapper.dXXT)
+    for opt in options:
+        t0 = time.time()
+        wrapper.layer.weight.data = W0.clone()
+        wrapper.H_in, wrapper.H_out, wrapper.dXXT = hess
+        set_option(wrapper, opt, qconfigs)
+        wrapper.quant(args.print_memory_usage)
+        a = copy.copy(args)
+        a.dump_dir = os.path.join(args.dump_dir, opt["name"])
+        save_layer_dump(a, block_idx, name, wrapper.dump, time.time() - t0)
+        wrapper.dump = {}
+
+
+def skip_block(args, block_idx, block, layers, quant_inps, fp_inps, block_kwargs, block_v):
+    """Advance fp/quant inputs through an already-solved block exactly as the solving path would."""
+    if fp_inps is not None:
+        kw = dict(block_kwargs, output_attentions=True) if block_v else block_kwargs
+        for j in range(len(fp_inps)):
+            fp_inps[j] = block(fp_inps[j].unsqueeze(0), **kw)[0]
+    for name, layer in layers.items():
+        d = np.load(os.path.join(args.resume_dump, f"layers.{block_idx:02d}.{name}.npz"))
+        assert int(d["bits"]) == int(d["zero_bits"]), "resume dump must be a native-grid run"
+        q, s, z = (torch.tensor(d[k], device=layer.weight.device).float() for k in ("codes", "scale", "zero"))
+        w = s.unsqueeze(-1) * (q.view(q.shape[0], s.shape[1], -1) - z.unsqueeze(-1))
+        layer.weight.data = w.reshape(q.shape).to(layer.weight.dtype)
+    for j in range(len(quant_inps)):
+        quant_inps[j] = block(quant_inps[j].unsqueeze(0), **block_kwargs)[0]
+
+
+@contextlib.contextmanager
+def gpu_lock():
+    path = os.environ.get("NB_GPU_LOCK")
+    if not path:
+        yield
+        return
+    import fcntl
+    with open(path, "w") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        torch.cuda.reset_peak_memory_stats()
+        yield
+        print(f"[gpu_lock] Hessian stage peak {torch.cuda.max_memory_reserved() / 2**30:.1f} GiB")

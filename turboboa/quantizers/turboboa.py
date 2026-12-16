@@ -41,6 +41,12 @@ class TurboBoA:
         # --- per-tensor qparams (flag-guarded; False => stock per-row / per-group search) ---
         self.per_tensor = opts.get('per_tensor', False)
         self.fixed_qparam = None    # (scale, zero) scalars used for every row/group when per_tensor
+        self.rtn_scales = opts.get('rtn_scales', False)
+        self.scale_mult = opts.get('scale_mult', None)
+        self.rate_kappa = opts.get('rate_kappa', None)   # bit-counting nested rule (None => plain rounding)
+        self.rate_ref_mult = opts.get('rate_ref_mult', 1.0)
+        self.rate_ref = None        # (bits per code [2^b], reference scales [d_out, n_groups])
+        self.rtn_qparam = None      # (scale, zero) [nh, rows, ng, 1] from the original weights when rtn_scales
         self.nested_mask = None     # arm A: bool [d_out, d_in]
         self.nested_fisher = None   # arm D: float [d_out, d_in]
         self.dump = {}              # integer codes / qparams / logs collected for the rate script
@@ -64,6 +70,9 @@ class TurboBoA:
             assert not self.refine_qparam, "per-tensor qparams: --refine_qparam would re-fit per-row scales after the solve; run without it"
             self.fixed_qparam = self.find_params_tensor(W, H_in)
             self.dump['per_tensor'] = True
+        if self.rtn_scales:
+            assert not self.act_order_col and not self.act_order_row and not self.per_tensor
+            self.rtn_qparam = self.quantizer.find_params_H(W, None, search=False)
         if self.nested is not None:
             assert not self.act_order_col and not self.act_order_row, "nested path: act-order permutation of the mask not implemented"
             assert self.quantizer.maxq.item() in (3, 7), "nested path: coarse grid must be --w_bits 2 or 3"
@@ -71,6 +80,7 @@ class TurboBoA:
             fisher = self.nested_fisher.reshape(W.shape).to(W.device).float() if self.nested_fisher is not None else None
             self.nested.begin_layer(W, H_in, H_out, mask=mask, fisher=fisher, maxq_c=int(self.quantizer.maxq.item()))
             self.dump['N'] = self.nested.N
+        self._n_heads_w = W.shape[0]
         self._ex = None
 
         if H_out is None:
@@ -170,6 +180,13 @@ class TurboBoA:
             R = torch.zeros(W.shape, dtype=torch.bool, device=W.device)
             F = torch.zeros(W.shape, dtype=torch.bool, device=W.device)
             Uinv2 = (1.0 / U_in.diagonal(dim1=-2, dim2=-1) ** 2).unsqueeze(-1).unsqueeze(-1)  # d_j = 1/U_in[j,j]^2, [nH,1,1] per column below
+        if self.rate_kappa is not None:
+            assert nested is None
+            bits_tab, s_ref = self.rate_ref
+            dj = 1.0 / U_in.diagonal(dim1=-2, dim2=-1) ** 2                                  # [nH, d]
+            rw = row_w if row_w is not None else torch.ones((1, 1, 1), device=W.device)
+            s2 = (s_ref.reshape(W.shape[0], -1, n_groups)[:, row_slice] * (self.scale_mult or 1.0) / self.rate_ref_mult) ** 2
+            lam = self.rate_kappa * (s2 * rw * dj.reshape(dj.shape[0], 1, n_groups, group_size).mean(-1)).mean() / 12
         scale, zero = torch.ones((*W.shape[:-1], 1), device=W.device), torch.zeros((*W.shape[:-1], 1), device=W.device)
         for idx_group in range(n_groups):
             c_start = idx_group * group_size
@@ -177,6 +194,9 @@ class TurboBoA:
                 s_t, z_t = self.fixed_qparam
                 scale_group = s_t.expand(*W.shape[:-2], 1).clone()
                 zero_group = z_t.expand(*W.shape[:-2], 1).clone()
+            elif self.rtn_qparam is not None:   # RTN scales of the original weights, no search
+                scale_group = self.rtn_qparam[0][:, row_slice, idx_group, :].clone()
+                zero_group = self.rtn_qparam[1][:, row_slice, idx_group, :].clone()
             elif self.qparam_comput == "MinMax":
                 scale_group, zero_group = self.quantizer.find_params_H(W[..., idx_group, :], None, search=False)
             elif self.qparam_comput == "MMSE":
@@ -185,12 +205,30 @@ class TurboBoA:
                 scale_group, zero_group = self.quantizer.find_params_H(W[..., idx_group, :], H_in[..., c_start:c_start+group_size, c_start:c_start+group_size], search=True)
             else:
                 raise NotImplementedError()
+            if self.scale_mult is not None:
+                assert nested is None and self.fixed_qparam is None and self.rtn_qparam is None
+                m = self.scale_mult
+                if torch.is_tensor(m):      # one multiplier per output row
+                    m = m.reshape(self._n_heads_w, -1, 1)[:, row_slice]
+                scale_group = scale_group * m
+                zero_group = torch.full_like(zero_group, (int(self.quantizer.maxq) + 1) // 2)
             scale[..., idx_group, :] = scale_group
             zero[..., idx_group, :] = zero_group
 
             for c1 in range(group_size):
                 w = W_update[..., idx_group, c1].unsqueeze(-1)
-                if nested is None:
+                if self.rate_kappa is not None:
+                    base, best = torch.round(w / scale_group) + zero_group, None
+                    for off in (0, -1, 1):      # nearest level first, then its neighbours (one of them is the coarse nested level)
+                        cc = torch.clamp(base + off, 0, self.quantizer.maxq)
+                        qq = scale_group * (cc - zero_group)
+                        J = (w - qq) ** 2 * dj[:, c_start+c1].reshape(-1, 1, 1) * rw + lam * bits_tab[cc.long()]
+                        if best is None:
+                            best, q = J, qq
+                        else:
+                            take = J < best
+                            best, q = torch.where(take, J, best), torch.where(take, qq, q)
+                elif nested is None:
                     q = fake_quantize(w, scale_group, zero_group, self.quantizer.maxq)
                 else:
                     q, q4, gain, refine, free = nested.round_column(
@@ -251,7 +289,7 @@ class TurboBoA:
             P2 = U_out.transpose(-1, -2)[:, r2:, r1:r2] @ U_out_sub_inv.transpose(-1, -2)
 
             # per-row OBS weight of this chunk's rows in the solver's own loss: [(U_sub^T U_sub)^-1]_ii
-            row_w = (U_out_sub_inv ** 2).sum(-1).unsqueeze(-1) if self.nested is not None else None
+            row_w = (U_out_sub_inv ** 2).sum(-1).unsqueeze(-1) if (self.nested is not None or self.rate_kappa is not None) else None
             Q_sub, scale_sub, zero_sub = self.gptq(W_update[:, r1:r2, :, :].clone(), H_in, U_in, P, row_w=row_w, row_slice=slice(r1, r2))
             Q[:, r1:r2, :, :] = Q_sub
             scale[:, r1:r2, :, :] = scale_sub

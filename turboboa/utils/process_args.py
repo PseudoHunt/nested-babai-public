@@ -49,6 +49,21 @@ def get_turboboa_arguments(**parser_kwargs):
     parser.add_argument('--log_percol', action='store_true', help='also store per-element gain/N_l (float16) in the dump')
     parser.add_argument('--per_tensor', action='store_true', help='one scale/zero per weight tensor (requires --group_size -1, no --refine_qparam)')
     
+    ## RCO per-layer allocation (flag-guarded; unset => unchanged solver)
+    parser.add_argument('--rco_db_options', type=str, default=None, help='JSON list of options; every layer is solved once per option on the same Hessians, the LAST option is propagated')
+    parser.add_argument('--layer_options', type=str, default=None, help='JSON {layer key: option}; per-layer w_bits / nested arm / lambda')
+
+    parser.add_argument('--start_block', type=int, default=0, help='skip solving blocks before this one; load their weights from --resume_dump')
+    parser.add_argument('--resume_dump', type=str, default=None, help='native-grid dump dir providing the already-quantized weights of skipped blocks')
+
+    parser.add_argument('--rtn_scales', action='store_true', help='no scale search: per-group min/max (RTN) scale/zero of the ORIGINAL weights, fixed for the whole solve')
+
+    parser.add_argument('--scale_mult', type=float, default=None, help='after the usual per-group scale search, widen the step by this factor and centre the zero (2^(b-1)); trades error for lower code entropy')
+
+    parser.add_argument('--rate_kappa', type=float, default=None, help='bit-counting nested rule: pick the level minimising e^2 d_j r_i + lam*bits(code), lam = kappa * mean(s^2 d_j r_i / 12); 2 ln2 = 1.386 is the high-rate optimum, 0 = plain rounding')
+    parser.add_argument('--rate_ref_mult', type=float, default=1.0, help='scale_mult used by the --rate_ref run')
+    parser.add_argument('--rate_ref', type=str, default=None, help='dump dir of a plain run whose per-tensor code histograms / scales define bits(code) and lam')
+
     # LM Eval Arguments
     parser.add_argument("--lm_eval", action="store_true", help="Evaluate the model on LM Eval tasks.")
     parser.add_argument('--tasks', nargs='+', default=["piqa", "hellaswag", "arc_easy", "arc_challenge", "winogrande", "lambada_openai", "lambada_standard", "openbookqa", "boolq"])
@@ -90,6 +105,10 @@ def get_turboboa_weight_quant_infos(args):
         'act_order_col': args.act_order_col, 
         'act_order_row': args.act_order_row, 
         'per_tensor': args.per_tensor,
+        'rtn_scales': args.rtn_scales,
+        'scale_mult': args.scale_mult,
+        'rate_kappa': args.rate_kappa,
+        'rate_ref_mult': args.rate_ref_mult,
     }
     hyperparams = {"replace": args.replace}
 
