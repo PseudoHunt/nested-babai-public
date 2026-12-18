@@ -1,0 +1,6 @@
+{"layer": "layers.00.self_attn.q_proj", "d_out": 2048, "d_in": 2048, "wall": 7.07, "bits": 4}
+{"layer": "layers.00.self_attn.k_proj", "d_out": 512, "d_in": 2048, "wall": 6.85, "bits": 4}
+{"layer": "layers.00.self_attn.v_proj", "d_out": 512, "d_in": 2048, "wall": 2.09, "bits": 4}
+{"layer": "layers.00.self_attn.o_proj", "d_out": 2048, "d_in": 2048, "wall": 1.93, "bits": 4}
+{"layer": "layers.00.mlp.gate_proj", "d_out": 8192, "d_in": 2048, "wall": 2.45, "bits": 4}
+{"layer": "layers.00.mlp.up_proj", "d_out": 8192, "d_in": 2048, "wall": 2.41, "bits": 4}

@@ -1,0 +1,505 @@
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+Quantization processing time: 3326.773
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=4, group_size=-1, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=False, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='none', nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-rd/results/rd_bank_pc_s0/db', log_percol=False, per_tensor=False, rd_loss=True, rco_db_options='/home/nested-rd/scripts/step_options.json', layer_options=None, start_block=0, resume_dump=None, rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+ppl performance
+load calibration from cache/testloader_llama_wikitext2_2048.cache
+wikitext2 : 11.105
+load calibration from cache/testloader_llama_c4-new_2048.cache
+c4-new : 17.686
+zero-shot performance
+{'wikitext2': 11.105, 'c4-new': 17.686, 'time': 3326.773}
+{
+ "rd_x1.0": 3.530990235331152,
+ "rd_x1.2": 3.312970717917116,
+ "rd_x1.6": 2.917918073914427,
+ "rd_x1.8": 2.755907073751359,
+ "rd_x1.4": 3.1026746055931276,
+ "x1.4": 3.1031009602969126
+}
+Token indices sequence length is longer than the specified maximum sequence length for this model (252853 > 131072). Running this sequence through the model will result in indexing errors
+Bank sanity checks passed
+waiting for GPU
+112 tensors, 6 options; all-option mean ideal bpw: {'rd_x1.0': 3.531, 'rd_x1.2': 3.313, 'rd_x1.6': 2.918, 'rd_x1.8': 2.756, 'rd_x1.4': 3.103, 'x1.4': 3.103}
+uniform rd_x1.0 {'kl': 0.10293487273156643, 'ideal_bpw': 3.5309902353311524, 'huffman_bpw': 3.5509575214879265, 'code_entropy': 3.523237718157122}
+uniform rd_x1.2 {'kl': 0.11096737440675497, 'ideal_bpw': 3.3129707179171173, 'huffman_bpw': 3.352270175670755, 'code_entropy': 3.305218200743087}
+uniform rd_x1.6 {'kl': 0.16781085170805454, 'ideal_bpw': 2.917918073914426, 'huffman_bpw': 2.9768987349395095, 'code_entropy': 2.9101655567403957}
+uniform rd_x1.8 {'kl': 0.2467433549463749, 'ideal_bpw': 2.7559070737513585, 'huffman_bpw': 2.8065385931524736, 'code_entropy': 2.7481545565773287}
+uniform rd_x1.4 {'kl': 0.13443631725385785, 'ideal_bpw': 3.102674605593128, 'huffman_bpw': 3.15233203254897, 'code_entropy': 3.0949220884190973}
+uniform x1.4 {'kl': 0.13028936320915818, 'ideal_bpw': 3.1031009602969135, 'huffman_bpw': 3.151898217612299, 'code_entropy': 3.095348443122883}
+surrogate 188s
+B3.103 DP-surrogate {'kl': 0.13263282598927617, 'ideal_bpw': 3.102051742648993, 'huffman_bpw': 3.14850430653013, 'code_entropy': 3.0942992254749626}
+B3.103 step 1 tau 0.970 KL 0.1139 budget err 0.0e+00 3s
+B3.103 step 10 tau 0.736 KL 0.1292 budget err 0.0e+00 33s
+B3.103 step 20 tau 0.541 KL 0.1231 budget err 0.0e+00 66s
+B3.103 step 30 tau 0.398 KL 0.1241 budget err 0.0e+00 99s
+B3.103 step 40 tau 0.293 KL 0.1254 budget err 4.4e-16 132s
+B3.103 step 50 tau 0.215 KL 0.1378 budget err 4.4e-16 165s
+B3.103 step 60 tau 0.158 KL 0.1360 budget err 0.0e+00 198s
+B3.103 step 70 tau 0.117 KL 0.1099 budget err 4.4e-16 230s
+B3.103 step 80 tau 0.086 KL 0.1194 budget err 0.0e+00 263s
+B3.103 step 90 tau 0.063 KL 0.1460 budget err 0.0e+00 296s
+B3.103 step 100 tau 0.046 KL 0.1355 budget err 4.4e-16 328s
+B3.103 step 110 tau 0.034 KL 0.1150 budget err 4.4e-16 361s
+B3.103 step 120 tau 0.025 KL 0.1197 budget err 0.0e+00 394s
+B3.103 step 130 tau 0.018 KL 0.1095 budget err 4.4e-16 426s
+B3.103 step 140 tau 0.014 KL 0.1245 budget err 0.0e+00 459s
+B3.103 step 150 tau 0.010 KL 0.1110 budget err 4.4e-16 491s
+B3.103 RCO {'kl': 0.13349509006366134, 'ideal_bpw': 3.1019702764329935, 'huffman_bpw': 3.1473346979453645, 'code_entropy': 3.0942177592589633}
+B3.103 dp_surrogate {'rd_x1.0': 16, 'rd_x1.2': 14, 'rd_x1.6': 19, 'rd_x1.8': 11, 'rd_x1.4': 23, 'x1.4': 29}
+B3.103 rco {'rd_x1.0': 10, 'rd_x1.2': 14, 'rd_x1.6': 21, 'rd_x1.8': 13, 'rd_x1.4': 25, 'x1.4': 29}
+waiting for GPU
+112 tensors, 5 options; all-option mean ideal bpw: {'x1.0': 3.547, 'x1.2': 3.313, 'x1.6': 2.918, 'x1.8': 2.756, 'x1.4': 3.103}
+uniform x1.0 {'kl': 0.11565772630274296, 'ideal_bpw': 3.546985791749595, 'huffman_bpw': 3.565945290285965, 'code_entropy': 3.539233274575565}
+uniform x1.2 {'kl': 0.11659499118104577, 'ideal_bpw': 3.3134445168834765, 'huffman_bpw': 3.3524207616674486, 'code_entropy': 3.3056919997094467}
+uniform x1.6 {'kl': 0.18768654763698578, 'ideal_bpw': 2.9184120956985247, 'huffman_bpw': 2.977382860307036, 'code_entropy': 2.910659578524495}
+uniform x1.8 {'kl': 0.2596443444490433, 'ideal_bpw': 2.7559073660860283, 'huffman_bpw': 2.8065392744952233, 'code_entropy': 2.748154848911998}
+uniform x1.4 {'kl': 0.13028936320915818, 'ideal_bpw': 3.1031009602969135, 'huffman_bpw': 3.151898217612299, 'code_entropy': 3.095348443122883}
+surrogate 151s
+B3.103 DP-surrogate {'kl': 0.13905369816347957, 'ideal_bpw': 3.1021358467054942, 'huffman_bpw': 3.149262409785698, 'code_entropy': 3.094383329531464}
+B3.103 step 1 tau 0.970 KL 0.1210 budget err 4.4e-16 3s
+B3.103 step 10 tau 0.736 KL 0.1428 budget err 0.0e+00 30s
+B3.103 step 20 tau 0.541 KL 0.1287 budget err 0.0e+00 60s
+B3.103 step 30 tau 0.398 KL 0.1380 budget err 4.4e-16 89s
+B3.103 step 40 tau 0.293 KL 0.1393 budget err 0.0e+00 119s
+B3.103 step 50 tau 0.215 KL 0.1491 budget err 0.0e+00 149s
+B3.103 step 60 tau 0.158 KL 0.1434 budget err 4.4e-16 179s
+B3.103 step 70 tau 0.117 KL 0.1176 budget err 4.4e-16 208s
+B3.103 step 80 tau 0.086 KL 0.1230 budget err 4.4e-16 238s
+B3.103 step 90 tau 0.063 KL 0.1447 budget err 0.0e+00 267s
+B3.103 step 100 tau 0.046 KL 0.1327 budget err 0.0e+00 297s
+B3.103 step 110 tau 0.034 KL 0.1170 budget err 0.0e+00 326s
+B3.103 step 120 tau 0.025 KL 0.1184 budget err 0.0e+00 355s
+B3.103 step 130 tau 0.018 KL 0.1135 budget err 4.4e-16 385s
+B3.103 step 140 tau 0.014 KL 0.1293 budget err 4.4e-16 414s
+B3.103 step 150 tau 0.010 KL 0.1177 budget err 0.0e+00 443s
+B3.103 RCO {'kl': 0.13921242021024227, 'ideal_bpw': 3.0820847917343013, 'huffman_bpw': 3.1278170737726936, 'code_entropy': 3.0743322745602715}
+B3.103 dp_surrogate {'x1.0': 13, 'x1.2': 26, 'x1.6': 16, 'x1.8': 16, 'x1.4': 41}
+B3.103 rco {'x1.0': 10, 'x1.2': 20, 'x1.6': 17, 'x1.8': 23, 'x1.4': 42}
+112 tensors, 1472 units, 5 options; uniform ideal bpw {'x1.0': np.float64(3.547), 'x1.2': np.float64(3.313), 'x1.6': np.float64(2.918), 'x1.8': np.float64(2.756), 'x1.4': np.float64(3.103)}
+uniform x1.0 {'kl': 0.11565772630274296, 'ideal_bpw': 3.5469857917495933, 'huffman_bpw': 3.5659452902859656, 'code_entropy': 3.5392332745755635}
+uniform x1.2 {'kl': 0.11659499118104577, 'ideal_bpw': 3.3134445168834747, 'huffman_bpw': 3.352420761667449, 'code_entropy': 3.3056919997094445}
+uniform x1.6 {'kl': 0.18768654763698578, 'ideal_bpw': 2.9184120956985247, 'huffman_bpw': 2.977382860307036, 'code_entropy': 2.9106595785244944}
+uniform x1.8 {'kl': 0.2596443444490433, 'ideal_bpw': 2.7559073660860287, 'huffman_bpw': 2.8065392744952233, 'code_entropy': 2.748154848911998}
+uniform x1.4 {'kl': 0.13028936320915818, 'ideal_bpw': 3.1031009602969126, 'huffman_bpw': 3.1518982176122994, 'code_entropy': 3.0953484431228824}
+surrogate 151s
+DP-surrogate {'kl': 0.14879115903750062, 'ideal_bpw': 3.1020038029636186, 'huffman_bpw': 3.1494252681732178, 'code_entropy': 3.0942512857895883}
+step 1 tau 0.970 KL 0.1267 budget err 6.2e-16 6s
+step 10 tau 0.736 KL 0.1419 budget err 0.0e+00 63s
+step 20 tau 0.541 KL 0.1367 budget err 6.2e-16 128s
+step 30 tau 0.398 KL 0.1306 budget err 6.2e-16 191s
+step 40 tau 0.293 KL 0.1245 budget err 6.2e-16 254s
+step 50 tau 0.215 KL 0.1399 budget err 0.0e+00 315s
+step 60 tau 0.158 KL 0.1317 budget err 6.2e-16 377s
+step 70 tau 0.117 KL 0.1156 budget err 6.2e-16 439s
+step 80 tau 0.086 KL 0.1215 budget err 0.0e+00 500s
+step 90 tau 0.063 KL 0.1401 budget err 0.0e+00 561s
+step 100 tau 0.046 KL 0.1290 budget err 0.0e+00 623s
+step 110 tau 0.034 KL 0.1126 budget err 6.2e-16 685s
+step 120 tau 0.025 KL 0.1166 budget err 0.0e+00 746s
+step 130 tau 0.018 KL 0.1040 budget err 6.2e-16 807s
+step 140 tau 0.014 KL 0.1184 budget err 6.2e-16 868s
+step 150 tau 0.010 KL 0.1103 budget err 6.2e-16 929s
+RCO {'kl': 0.13533134711906314, 'ideal_bpw': 3.097450595726842, 'huffman_bpw': 3.145466453042524, 'code_entropy': 3.0896980785528108}
+dp_surrogate units per option {'x1.0': 109, 'x1.2': 265, 'x1.6': 221, 'x1.8': 197, 'x1.4': 680}
+rco units per option {'x1.0': 93, 'x1.2': 210, 'x1.6': 295, 'x1.8': 369, 'x1.4': 505}
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 4.007745150862069,
+ "ideal_bpw": 3.1019702764329944,
+ "huffman_bpw": 3.1473346979453645,
+ "refined_frac": null,
+ "free_frac": null
+}
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+Quantization processing time: 53.841
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=4, group_size=-1, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=False, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='none', nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-rd/results/rd_bank_pc_s0/frozen_rco', log_percol=False, per_tensor=False, rd_loss=False, rco_db_options=None, layer_options=None, start_block=16, resume_dump='/home/nested-rd/results/rd_bank_pc_s0/frozen_rco', rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+ppl performance
+load calibration from cache/testloader_llama_wikitext2_2048.cache
+wikitext2 : 11.184
+load calibration from cache/testloader_llama_c4-new_2048.cache
+c4-new : 17.752
+zero-shot performance
+{'wikitext2': 11.184, 'c4-new': 17.752, 'time': 53.841}
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 4.007745150862069,
+ "ideal_bpw": 3.1020517426489906,
+ "huffman_bpw": 3.14850430653013,
+ "refined_frac": null,
+ "free_frac": null
+}
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+Quantization processing time: 53.946
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=4, group_size=-1, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=False, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='none', nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-rd/results/rd_bank_pc_s0/frozen_dp_surrogate', log_percol=False, per_tensor=False, rd_loss=False, rco_db_options=None, layer_options=None, start_block=16, resume_dump='/home/nested-rd/results/rd_bank_pc_s0/frozen_dp_surrogate', rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+ppl performance
+load calibration from cache/testloader_llama_wikitext2_2048.cache
+wikitext2 : 11.100
+load calibration from cache/testloader_llama_c4-new_2048.cache
+c4-new : 17.838
+zero-shot performance
+{'wikitext2': 11.1, 'c4-new': 17.838, 'time': 53.946}
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 4.007745150862069,
+ "ideal_bpw": 3.0820847917343017,
+ "huffman_bpw": 3.1278170737726936,
+ "refined_frac": null,
+ "free_frac": null
+}
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+Quantization processing time: 53.866
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=4, group_size=-1, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=False, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='none', nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-rd/results/rd_bank_pc_s0/frozen_plain', log_percol=False, per_tensor=False, rd_loss=False, rco_db_options=None, layer_options=None, start_block=16, resume_dump='/home/nested-rd/results/rd_bank_pc_s0/frozen_plain', rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+ppl performance
+load calibration from cache/testloader_llama_wikitext2_2048.cache
+wikitext2 : 11.181
+load calibration from cache/testloader_llama_c4-new_2048.cache
+c4-new : 17.979
+zero-shot performance
+{'wikitext2': 11.181, 'c4-new': 17.979, 'time': 53.866}
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 4.007745150862069,
+ "ideal_bpw": 3.097450595726842,
+ "huffman_bpw": 3.145466453042524,
+ "refined_frac": null,
+ "free_frac": null
+}
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+Quantization processing time: 53.751
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=4, group_size=-1, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=False, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='none', nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-rd/results/rd_bank_pc_s0/frozen_blocks', log_percol=False, per_tensor=False, rd_loss=False, rco_db_options=None, layer_options=None, start_block=16, resume_dump='/home/nested-rd/results/rd_bank_pc_s0/frozen_blocks', rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+ppl performance
+load calibration from cache/testloader_llama_wikitext2_2048.cache
+wikitext2 : 11.121
+load calibration from cache/testloader_llama_c4-new_2048.cache
+c4-new : 17.906
+zero-shot performance
+{'wikitext2': 11.121, 'c4-new': 17.906, 'time': 53.751}

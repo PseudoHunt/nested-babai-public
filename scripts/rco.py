@@ -50,6 +50,7 @@ def normal(a, C):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--base", default="w3", help="Reference option for KL swaps (x1.4 for step DB)")
     ap.add_argument("--db", required=True); ap.add_argument("--options", required=True)
     ap.add_argument("--model", required=True); ap.add_argument("--calib", required=True)
     ap.add_argument("--budgets", type=float, nargs="+", required=True, help="mean ideal bpw (Shannon + side info)")
@@ -62,7 +63,9 @@ def main():
     if os.environ.get("NB_GPU_LOCK"):      # wait for any run holding the GPU exclusively-with-us lock
         import fcntl
         excl = open(os.environ["NB_GPU_LOCK"] + ".excl", "w"); print("waiting for GPU", flush=True); fcntl.flock(excl, fcntl.LOCK_EX)
-    opts = json.load(open(a.options)); names = [o["name"] for o in opts]; K = len(opts); w3 = names.index("w3")
+    opts = json.load(open(a.options)); names = [o["name"] for o in opts]; K = len(opts); base_idx = names.index(a.base)
+    records_path = os.path.join(a.db, 'records.json')
+    records = json.load(open(records_path)) if os.path.exists(records_path) else None
     keys = sorted(set.intersection(*[{os.path.basename(f)[:-4] for f in glob.glob(f"{a.db}/{n}/*.npz")} for n in names]))
     if not a.smoke: assert len(keys) == 112, len(keys)
     N = len(keys); dev = "cuda"
@@ -109,24 +112,26 @@ def main():
     @torch.no_grad()
     def kl_eval(zv, xs): assign(zv); return float(np.mean([kl(x).item() for x in xs]))
 
-    # sanity: assembled w3 must give a finite, stable KL; also the per-option uniform points
+    # sanity: assembled base must give a finite, stable KL; also the per-option uniform points
     stats = lambda z: dict(ideal_bpw=float((w * ideal[range(N), z]).sum()), huffman_bpw=float((w * huff[range(N), z]).sum()),
                            code_entropy=float((w * code_h[range(N), z]).sum()))
     res = {"uniform": {}}
     for j, o in enumerate(names):
         z = np.full(N, j); res["uniform"][o] = dict(kl=kl_eval(z, held), **stats(z)); print("uniform", o, res["uniform"][o], flush=True)
 
-    # surrogate: single-swap KL from the all-w3 model
-    t0 = time.time(); base = np.full(N, w3); sx = train[: a.nsur]; b0 = kl_eval(base, sx); S = np.zeros((N, K))
+    # surrogate: single-swap KL from the base model
+    t0 = time.time(); base = np.full(N, base_idx); sx = train[: a.nsur]; b0 = kl_eval(base, sx); S = np.zeros((N, K))
     for i in range(N):
         for j in range(K):
-            if j != w3: z = base.copy(); z[i] = j; S[i, j] = kl_eval(z, sx) - b0
+            if j != base_idx: z = base.copy(); z[i] = j; S[i, j] = kl_eval(z, sx) - b0
     np.savez(f"{a.out}/surrogate.npz", S=S, ideal=ideal, huff=huff, code_h=code_h, n=n, keys=keys, names=names)
     print(f"surrogate {time.time()-t0:.0f}s", flush=True)
 
     for p in P: p.requires_grad_(True)
     for B in a.budgets:
         tag = f"B{B:.3f}"; rng = np.random.default_rng(0); torch.manual_seed(0)
+        if not cost.min(1).sum() < B < cost.max(1).sum():
+            raise ValueError("budget must be strictly inside the option range")
         zs = dp_solve(-S, cost, B); out = {"dp_surrogate": dict(kl=kl_eval(zs, held), z=zs.tolist(), **stats(zs))}
         print(tag, "DP-surrogate", {k: v for k, v in out["dp_surrogate"].items() if k != "z"}, flush=True)
         al = torch.tensor(-S / (np.abs(S).mean() + 1e-12), device=dev, dtype=torch.float64).clamp(-3, 3)
@@ -157,7 +162,10 @@ def main():
         print(tag, "RCO", {k: v for k, v in out["rco"].items() if k != "z"}, flush=True)
         for nm in ("dp_surrogate", "rco"):
             zz = out[nm]["z"]; print(tag, nm, {o: zz.count(j) for j, o in enumerate(names)})
-            json.dump({k: opts[zz[i]] for i, k in enumerate(keys)}, open(f"{a.out}/{tag}_{nm}.json", "w"), indent=1)
+            choice = {k: opts[zz[i]] for i, k in enumerate(keys)}
+            if records is not None:
+                choice = {k: records[k][o["name"]] for k, o in choice.items()}
+            json.dump(choice, open(f"{a.out}/{tag}_{nm}.json", "w"), indent=1)
         res[tag] = out
     json.dump(dict(keys=keys, names=names, **res), open(f"{a.out}/result.json", "w"), indent=1)
 

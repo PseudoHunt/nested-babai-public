@@ -49,6 +49,7 @@ class TurboBoA:
         self.rtn_qparam = None      # (scale, zero) [nh, rows, ng, 1] from the original weights when rtn_scales
         self.nested_mask = None     # arm A: bool [d_out, d_in]
         self.nested_fisher = None   # arm D: float [d_out, d_in]
+        self.record_rd_loss = False
         self.dump = {}              # integer codes / qparams / logs collected for the rate script
 
 
@@ -104,6 +105,22 @@ class TurboBoA:
         if self.act_order_col:
             Q = reverse_reorder_col(Q, invperm_col)
         
+        if self.record_rd_loss:
+            # Same quadratic as compute_loss_degradation, preserving independently
+            # exchangeable units. dXXT already includes alpha in preprocess().
+            w = W.flatten(2)
+            e = Q.flatten(2) - w
+            residual = e @ H_in
+            if dXXT is not None:
+                residual = residual - 2 * (w @ dXXT)
+            if H_out is None:
+                unit_loss = (residual * e).sum(-1)
+            else:
+                # Keep all cross-row terms within each Q/K head.
+                unit_loss = (H_out * (residual @ e.transpose(-1, -2))).sum((-1, -2))
+            self.dump['rd_loss'] = unit_loss.flatten().cpu()
+            del residual, e, w
+
         # --- dump integer codes + qparams (exact, fp32) for the rate script; nested extras if present ---
         d_out, d_in = self.org_shape
         if self.nested is not None:

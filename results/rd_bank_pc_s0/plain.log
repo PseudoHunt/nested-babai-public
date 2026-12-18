@@ -1,0 +1,28 @@
+waiting for GPU
+112 tensors, 5 options; all-option mean ideal bpw: {'x1.0': 3.547, 'x1.2': 3.313, 'x1.6': 2.918, 'x1.8': 2.756, 'x1.4': 3.103}
+uniform x1.0 {'kl': 0.11565772630274296, 'ideal_bpw': 3.546985791749595, 'huffman_bpw': 3.565945290285965, 'code_entropy': 3.539233274575565}
+uniform x1.2 {'kl': 0.11659499118104577, 'ideal_bpw': 3.3134445168834765, 'huffman_bpw': 3.3524207616674486, 'code_entropy': 3.3056919997094467}
+uniform x1.6 {'kl': 0.18768654763698578, 'ideal_bpw': 2.9184120956985247, 'huffman_bpw': 2.977382860307036, 'code_entropy': 2.910659578524495}
+uniform x1.8 {'kl': 0.2596443444490433, 'ideal_bpw': 2.7559073660860283, 'huffman_bpw': 2.8065392744952233, 'code_entropy': 2.748154848911998}
+uniform x1.4 {'kl': 0.13028936320915818, 'ideal_bpw': 3.1031009602969135, 'huffman_bpw': 3.151898217612299, 'code_entropy': 3.095348443122883}
+surrogate 151s
+B3.103 DP-surrogate {'kl': 0.13905369816347957, 'ideal_bpw': 3.1021358467054942, 'huffman_bpw': 3.149262409785698, 'code_entropy': 3.094383329531464}
+B3.103 step 1 tau 0.970 KL 0.1210 budget err 4.4e-16 3s
+B3.103 step 10 tau 0.736 KL 0.1428 budget err 0.0e+00 30s
+B3.103 step 20 tau 0.541 KL 0.1287 budget err 0.0e+00 60s
+B3.103 step 30 tau 0.398 KL 0.1380 budget err 4.4e-16 89s
+B3.103 step 40 tau 0.293 KL 0.1393 budget err 0.0e+00 119s
+B3.103 step 50 tau 0.215 KL 0.1491 budget err 0.0e+00 149s
+B3.103 step 60 tau 0.158 KL 0.1434 budget err 4.4e-16 179s
+B3.103 step 70 tau 0.117 KL 0.1176 budget err 4.4e-16 208s
+B3.103 step 80 tau 0.086 KL 0.1230 budget err 4.4e-16 238s
+B3.103 step 90 tau 0.063 KL 0.1447 budget err 0.0e+00 267s
+B3.103 step 100 tau 0.046 KL 0.1327 budget err 0.0e+00 297s
+B3.103 step 110 tau 0.034 KL 0.1170 budget err 0.0e+00 326s
+B3.103 step 120 tau 0.025 KL 0.1184 budget err 0.0e+00 355s
+B3.103 step 130 tau 0.018 KL 0.1135 budget err 4.4e-16 385s
+B3.103 step 140 tau 0.014 KL 0.1293 budget err 4.4e-16 414s
+B3.103 step 150 tau 0.010 KL 0.1177 budget err 0.0e+00 443s
+B3.103 RCO {'kl': 0.13921242021024227, 'ideal_bpw': 3.0820847917343013, 'huffman_bpw': 3.1278170737726936, 'code_entropy': 3.0743322745602715}
+B3.103 dp_surrogate {'x1.0': 13, 'x1.2': 26, 'x1.6': 16, 'x1.8': 16, 'x1.4': 41}
+B3.103 rco {'x1.0': 10, 'x1.2': 20, 'x1.6': 17, 'x1.8': 23, 'x1.4': 42}

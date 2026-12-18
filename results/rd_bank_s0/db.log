@@ -1,0 +1,827 @@
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+NOT supported for group-wise quantization yet
+Quantization processing time: 3690.025
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=4, group_size=128, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=True, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='none', nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-rd/results/rd_bank_s0/db', log_percol=False, per_tensor=False, rd_loss=True, rco_db_options='/home/nested-rd/scripts/step_options.json', layer_options=None, start_block=0, resume_dump=None, rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+ppl performance
+load calibration from cache/testloader_llama_wikitext2_2048.cache
+wikitext2 : 10.943
+load calibration from cache/testloader_llama_c4-new_2048.cache
+c4-new : 17.361
+zero-shot performance
+{'wikitext2': 10.943, 'c4-new': 17.361, 'time': 3690.025}

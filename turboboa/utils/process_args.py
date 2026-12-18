@@ -50,6 +50,7 @@ def get_turboboa_arguments(**parser_kwargs):
     parser.add_argument('--per_tensor', action='store_true', help='one scale/zero per weight tensor (requires --group_size -1, no --refine_qparam)')
     
     ## RCO per-layer allocation (flag-guarded; unset => unchanged solver)
+    parser.add_argument('--rd_loss', action='store_true', help='Save row or head reconstruction losses for a step-width option DB')
     parser.add_argument('--rco_db_options', type=str, default=None, help='JSON list of options; every layer is solved once per option on the same Hessians, the LAST option is propagated')
     parser.add_argument('--layer_options', type=str, default=None, help='JSON {layer key: option}; per-layer w_bits / nested arm / lambda')
 

@@ -393,6 +393,8 @@ def save_layer_dump(args, block_idx, name, dump, wall):
     out = dict(codes=codes.numpy(), scale=dump['scale'].numpy().astype(np.float32), zero=dump['zero'].numpy(), bits=np.int64(dump['bits']),
                zero_bits=np.int64(dump.get('zero_bits', 3 if 'q4' in dump else dump['bits'])),
                n_qparams=np.int64(1 if dump.get('per_tensor') else dump['scale'].numel()))
+    if 'rd_loss' in dump:
+        out['rd_loss'] = dump['rd_loss'].numpy()
     row = dict(layer=key, d_out=int(codes.shape[0]), d_in=int(codes.shape[1]), wall=round(wall, 2), bits=int(dump['bits']))
     if 'refine' in dump:
         refine = dump['refine'].numpy()
@@ -435,6 +437,10 @@ def solve_all_options(args, block_idx, name, wrapper, qconfigs):
     import copy
     with open(args.rco_db_options) as f:
         options = json.load(f)
+    wrapper.record_rd_loss = getattr(args, 'rd_loss', False)
+    if wrapper.record_rd_loss:
+        assert qconfigs['group_size'] in (128, -1) and not wrapper.act_order_row and not wrapper.act_order_col
+        assert all(o['w_bits'] == 4 and o['lam'] is None and 'scale_mult' in o for o in options)
     W0 = wrapper.layer.weight.data.clone()
     hess = (wrapper.H_in, wrapper.H_out, wrapper.dXXT)
     for opt in options:

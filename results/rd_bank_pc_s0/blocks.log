@@ -1,0 +1,27 @@
+112 tensors, 1472 units, 5 options; uniform ideal bpw {'x1.0': np.float64(3.547), 'x1.2': np.float64(3.313), 'x1.6': np.float64(2.918), 'x1.8': np.float64(2.756), 'x1.4': np.float64(3.103)}
+uniform x1.0 {'kl': 0.11565772630274296, 'ideal_bpw': 3.5469857917495933, 'huffman_bpw': 3.5659452902859656, 'code_entropy': 3.5392332745755635}
+uniform x1.2 {'kl': 0.11659499118104577, 'ideal_bpw': 3.3134445168834747, 'huffman_bpw': 3.352420761667449, 'code_entropy': 3.3056919997094445}
+uniform x1.6 {'kl': 0.18768654763698578, 'ideal_bpw': 2.9184120956985247, 'huffman_bpw': 2.977382860307036, 'code_entropy': 2.9106595785244944}
+uniform x1.8 {'kl': 0.2596443444490433, 'ideal_bpw': 2.7559073660860287, 'huffman_bpw': 2.8065392744952233, 'code_entropy': 2.748154848911998}
+uniform x1.4 {'kl': 0.13028936320915818, 'ideal_bpw': 3.1031009602969126, 'huffman_bpw': 3.1518982176122994, 'code_entropy': 3.0953484431228824}
+surrogate 151s
+DP-surrogate {'kl': 0.14879115903750062, 'ideal_bpw': 3.1020038029636186, 'huffman_bpw': 3.1494252681732178, 'code_entropy': 3.0942512857895883}
+step 1 tau 0.970 KL 0.1267 budget err 6.2e-16 6s
+step 10 tau 0.736 KL 0.1419 budget err 0.0e+00 63s
+step 20 tau 0.541 KL 0.1367 budget err 6.2e-16 128s
+step 30 tau 0.398 KL 0.1306 budget err 6.2e-16 191s
+step 40 tau 0.293 KL 0.1245 budget err 6.2e-16 254s
+step 50 tau 0.215 KL 0.1399 budget err 0.0e+00 315s
+step 60 tau 0.158 KL 0.1317 budget err 6.2e-16 377s
+step 70 tau 0.117 KL 0.1156 budget err 6.2e-16 439s
+step 80 tau 0.086 KL 0.1215 budget err 0.0e+00 500s
+step 90 tau 0.063 KL 0.1401 budget err 0.0e+00 561s
+step 100 tau 0.046 KL 0.1290 budget err 0.0e+00 623s
+step 110 tau 0.034 KL 0.1126 budget err 6.2e-16 685s
+step 120 tau 0.025 KL 0.1166 budget err 0.0e+00 746s
+step 130 tau 0.018 KL 0.1040 budget err 6.2e-16 807s
+step 140 tau 0.014 KL 0.1184 budget err 6.2e-16 868s
+step 150 tau 0.010 KL 0.1103 budget err 6.2e-16 929s
+RCO {'kl': 0.13533134711906314, 'ideal_bpw': 3.097450595726842, 'huffman_bpw': 3.145466453042524, 'code_entropy': 3.0896980785528108}
+dp_surrogate units per option {'x1.0': 109, 'x1.2': 265, 'x1.6': 221, 'x1.8': 197, 'x1.4': 680}
+rco units per option {'x1.0': 93, 'x1.2': 210, 'x1.6': 295, 'x1.8': 369, 'x1.4': 505}
