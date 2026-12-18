@@ -1,0 +1,1 @@
+rate.json copied from runs/pc_B8g_s0 (valid fixed-scale per-channel nested 8%); the original refit run is in invalid_refit/

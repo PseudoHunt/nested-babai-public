@@ -1,0 +1,77 @@
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+Loss: 30.48 -> 182.48
+    refined 7.996%  free 50.9%  N=0.02163  9.4s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+Loss: 14.07 -> 63.01
+    refined 8.000%  free 50.6%  N=0.02163  8.2s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+Loss: 0.01 -> 0.04
+    refined 7.999%  free 51.9%  N=7.262e-07  2.6s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+Loss: 0.01 -> 0.03
+    refined 8.000%  free 50.6%  N=3.108e-07  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+Loss: 7.75 -> 14.53
+    refined 8.000%  free 50.7%  N=4.384e-05  4.9s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+Loss: 6.10 -> 9.81
+    refined 8.000%  free 50.6%  N=2.501e-05  5.0s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+Loss: 0.05 -> 0.13
+    refined 7.999%  free 50.7%  N=3.739e-07  17.1s
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+[gpu_lock] Hessian stage peak 16.2 GiB
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+Loss: -6.66 -> 1901.60
+    refined 7.984%  free 50.8%  N=0.2116  7.6s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+Loss: -7.89 -> 321.01
+    refined 7.997%  free 50.5%  N=0.212  8.0s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+Loss: -0.01 -> 0.03
+    refined 7.968%  free 50.9%  N=2.223e-06  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+Loss: 0.03 -> 0.12
+    refined 8.000%  free 50.7%  N=9.308e-07  3.4s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+Loss: 7.61 -> 18.88
+    refined 8.000%  free 50.7%  N=0.0001  5.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+Loss: 6.64 -> 12.74
+    refined 8.000%  free 50.7%  N=3.065e-05  4.9s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+Loss: -1.93 -> -12.19
+    refined 7.999%  free 50.6%  N=3.762e-06  26.5s
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+Traceback (most recent call last):
+  File "/home/nested-weight-rco/turboboa/main.py", line 48, in <module>
+    turboboa_fwrd(llm, calib_data, qconfigs, turboboa_opts, hyperparams, args)
+  File "/home/nested-babai/venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/nested-weight-rco/turboboa/quantize.py", line 75, in turboboa_fwrd
+    fp_inps = compute_Hessian(transformer_block, n_heads, n_kv_heads, head_dim, wrappers, quant_inps, fp_inps, block_kwargs, block_v, rotary_matrix)
+  File "/home/nested-babai/venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/nested-weight-rco/turboboa/quantize.py", line 196, in compute_Hessian
+    XXT_value, n_data_in_value = compute_cov(XXT_value, n_data_in_value, quant_inp_value)
+  File "/home/nested-weight-rco/turboboa/utils/hessian_utils.py", line 79, in compute_cov
+    cov += (2 / n_data) * (data_1.float() @ data_2.float().transpose(-1, -2))
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 512.00 MiB. GPU 0 has a total capacity of 23.60 GiB of which 486.88 MiB is free. Process 6559 has 13.11 GiB memory in use. Including non-PyTorch memory, this process has 10.00 GiB memory in use. Of the allocated memory 8.59 GiB is allocated by PyTorch, and 1.09 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

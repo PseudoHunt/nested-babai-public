@@ -1,0 +1,1014 @@
+eligible 473223187  mode b1  cap None  F 0  B 9660411  sum(max(b,0)) 473223187  sum(min(b,0)) 0
+price histogram (price: count) {1: 473223187}
+init budget residual 0.0605244655162096
+Token indices sequence length is longer than the specified maximum sequence length for this model (252853 > 131072). Running this sequence through the model will result in indexing errors
+initial validation KL (deterministic) 0.22090219892561436 slack bits 0
+1 train KL 0.1677 soft budget residual 0.753 slack 0 k_r {1: 9660411} peak GB 18.52 61s/step
+5 train KL 0.151 soft budget residual 0.118 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+10 train KL 0.1826 soft budget residual -0.381 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+15 train KL 0.1159 soft budget residual 0.257 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+20 train KL 0.1799 soft budget residual 0.263 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+25 train KL 0.1892 soft budget residual 0.481 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+30 train KL 0.1209 soft budget residual -0.611 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+35 train KL 0.1186 soft budget residual 0.33 slack 0 k_r {1: 9660411} peak GB 18.58 62s/step
+40 train KL 0.1633 soft budget residual -0.281 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+45 train KL 0.1016 soft budget residual 0.671 slack 1 k_r {1: 9660410} peak GB 18.58 61s/step
+50 train KL 0.1345 soft budget residual 0.342 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+final validation KL 0.3847130984067917 requested refinements 9660411 bits used 9660411 of budget 9660411 slack 0
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 4.1484375,
+ "ideal_bpw": 3.0446956094523197,
+ "huffman_bpw": 3.0970810651779175,
+ "refined_frac": 0.009927678724815106,
+ "free_frac": 0.5136844834377026
+}
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.331%  free 51.6%  N=0.02163  11.0s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.432%  free 51.3%  N=0.02163  10.4s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.557%  free 52.1%  N=7.262e-07  3.2s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.801%  free 51.1%  N=3.108e-07  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 1.428%  free 51.4%  N=4.384e-05  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.561%  free 51.4%  N=2.501e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.689%  free 51.4%  N=3.739e-07  11.8s
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.796%  free 51.5%  N=0.2358  11.0s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.669%  free 51.4%  N=0.2364  10.7s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.417%  free 51.4%  N=1.43e-06  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.773%  free 51.3%  N=7.068e-07  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 1.240%  free 51.5%  N=8.866e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.460%  free 51.5%  N=2.982e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.523%  free 51.9%  N=3.244e-05  11.2s
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.803%  free 51.4%  N=0.1939  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.967%  free 51.3%  N=0.1943  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.047%  free 51.3%  N=1.876e-06  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.217%  free 51.4%  N=8.928e-07  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 1.035%  free 51.5%  N=0.0001396  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.393%  free 51.5%  N=3.762e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.327%  free 51.6%  N=5.559e-07  11.4s
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.903%  free 51.3%  N=0.1794  10.7s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 2.083%  free 51.4%  N=0.1805  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.371%  free 51.2%  N=2.983e-06  3.2s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.593%  free 51.3%  N=1.372e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.602%  free 51.5%  N=0.0002659  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.198%  free 51.5%  N=4.578e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.187%  free 51.5%  N=7.379e-07  11.3s
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.684%  free 51.3%  N=0.1808  11.1s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.680%  free 51.3%  N=0.1816  10.7s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.211%  free 51.1%  N=5.255e-06  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.559%  free 51.3%  N=1.969e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.440%  free 51.4%  N=0.000336  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.127%  free 51.4%  N=4.722e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.144%  free 51.4%  N=8.734e-07  11.8s
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.730%  free 51.3%  N=0.1872  11.2s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.432%  free 51.3%  N=0.1879  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.005%  free 51.2%  N=8.658e-06  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.527%  free 51.3%  N=2.431e-06  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.385%  free 51.4%  N=0.0003102  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.923%  free 51.4%  N=5.574e-05  3.2s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.968%  free 51.4%  N=1.015e-06  11.9s
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.729%  free 51.2%  N=0.168  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.312%  free 51.3%  N=0.1688  10.7s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.031%  free 51.1%  N=1.343e-05  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.794%  free 51.2%  N=2.797e-06  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.323%  free 51.3%  N=0.0003131  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.824%  free 51.4%  N=5.7e-05  3.2s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.936%  free 51.3%  N=9.597e-07  11.4s
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.698%  free 51.3%  N=0.09061  10.9s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.266%  free 51.3%  N=0.09134  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.011%  free 51.1%  N=1.289e-05  3.2s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.675%  free 51.2%  N=3.059e-06  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.320%  free 51.3%  N=0.000335  3.3s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.795%  free 51.4%  N=6.281e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.958%  free 51.2%  N=1.09e-06  12.0s
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.758%  free 51.3%  N=0.1309  11.0s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.280%  free 51.3%  N=0.1324  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.999%  free 51.1%  N=1.656e-05  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.805%  free 51.3%  N=3.226e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.320%  free 51.3%  N=0.0004105  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.878%  free 51.3%  N=6.859e-05  3.2s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.013%  free 51.3%  N=1.344e-06  11.7s
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.627%  free 51.3%  N=0.1494  11.0s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.422%  free 51.2%  N=0.1508  10.3s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.294%  free 51.0%  N=1.311e-05  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.672%  free 51.2%  N=3.887e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.375%  free 51.3%  N=0.0004556  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.993%  free 51.3%  N=7.727e-05  3.2s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.165%  free 51.3%  N=1.683e-06  11.7s
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.626%  free 51.3%  N=0.1723  11.1s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.246%  free 51.3%  N=0.1732  10.4s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.862%  free 51.3%  N=1.157e-05  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.153%  free 51.3%  N=2.362e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.589%  free 51.3%  N=0.0004291  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.034%  free 51.4%  N=8.654e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.255%  free 51.4%  N=2.073e-06  11.8s
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.403%  free 51.4%  N=0.1653  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 0.863%  free 51.3%  N=0.1666  10.4s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.475%  free 51.1%  N=7.21e-06  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.773%  free 51.3%  N=2.669e-06  2.8s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.810%  free 51.4%  N=0.000376  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.041%  free 51.3%  N=9.614e-05  3.2s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.230%  free 51.4%  N=2.428e-06  11.8s
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.410%  free 51.3%  N=0.1764  11.2s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 0.923%  free 51.2%  N=0.1772  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.379%  free 51.1%  N=9.104e-06  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.680%  free 51.2%  N=4.539e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.935%  free 51.4%  N=0.0002687  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.000%  free 51.4%  N=0.0001042  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.104%  free 51.5%  N=2.655e-06  11.8s
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.389%  free 51.2%  N=0.177  11.1s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 0.963%  free 51.1%  N=0.1776  10.7s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.530%  free 51.3%  N=9.869e-06  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.676%  free 51.3%  N=6.024e-06  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.892%  free 51.4%  N=0.0002607  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.981%  free 51.4%  N=0.0001334  3.2s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.049%  free 51.5%  N=4.362e-06  11.7s
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.420%  free 51.2%  N=0.1191  11.0s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 0.998%  free 51.4%  N=0.12  10.3s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.800%  free 51.1%  N=1.452e-05  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.886%  free 51.2%  N=1.563e-05  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.767%  free 51.4%  N=0.0003486  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.873%  free 51.4%  N=0.0001931  3.2s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.900%  free 51.4%  N=8.506e-06  12.0s
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.532%  free 51.2%  N=0.1569  11.2s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.227%  free 51.4%  N=0.1578  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.075%  free 51.0%  N=4.671e-05  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.011%  free 51.3%  N=3.774e-05  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.679%  free 51.3%  N=0.0004488  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.747%  free 51.3%  N=0.0004589  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.939%  free 51.4%  N=7.98e-05  12.4s
+Quantization processing time: 1836.903
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=3, group_size=128, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=True, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='RCO', capture_nested=True, mask_dir='/home/nested-weight-rco/results/weight_rco_s0_low/rate/b1_frozen', skip_eval=True, nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-weight-rco/results/weight_rco_s0_low/rate/b1_replay', log_percol=False, per_tensor=False, rco_db_options=None, layer_options=None, start_block=0, resume_dump=None, rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+{'time': 1836.903}
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 4.1484375,
+ "ideal_bpw": 3.0282554067978475,
+ "huffman_bpw": 3.0849534273147583,
+ "refined_frac": 0.009927678724815106,
+ "free_frac": 0.5137367166321853
+}
+Token indices sequence length is longer than the specified maximum sequence length for this model (252853 > 131072). Running this sequence through the model will result in indexing errors
+{'actual_kl': 0.20454619638621807, 'effective': 7300889, 'eligible': 473172360}
+b1 complete Thu Dec 17 20:27:32 UTC 2026
+eligible 473223187  mode huff  cap 3002624158  F 2966074235  B 36549923  sum(max(b,0)) 2333450861  sum(min(b,0)) 0
+price histogram (price: count) {3: 651145, 4: 100598260, 5: 302738306, 6: 69235476}
+init budget residual 3.2088415175676346
+Token indices sequence length is longer than the specified maximum sequence length for this model (252853 > 131072). Running this sequence through the model will result in indexing errors
+initial validation KL (deterministic) 0.22124887630343437 slack bits 11
+1 train KL 0.1762 soft budget residual -1.11 slack 11 k_r {3: 51559, 4: 3420533, 5: 4112903, 6: 358098} peak GB 18.52 46s/step
+5 train KL 0.1609 soft budget residual -1.093 slack 2 k_r {3: 51760, 4: 3450955, 5: 4098475, 6: 349741} peak GB 18.58 46s/step
+10 train KL 0.2091 soft budget residual 1.409 slack 10 k_r {3: 52120, 4: 3478324, 5: 4088853, 6: 339332} peak GB 18.58 46s/step
+15 train KL 0.1636 soft budget residual 0.841 slack 13 k_r {3: 51590, 4: 3486961, 5: 4087560, 6: 334916} peak GB 18.58 46s/step
+20 train KL 0.1685 soft budget residual -0.225 slack 10 k_r {3: 51091, 4: 3486174, 5: 4090982, 6: 332839} peak GB 18.58 46s/step
+25 train KL 0.1471 soft budget residual 1.622 slack 7 k_r {3: 50730, 4: 3478870, 5: 4096728, 6: 333101} peak GB 18.58 46s/step
+30 train KL 0.1318 soft budget residual 1.193 slack 6 k_r {3: 50062, 4: 3470466, 5: 4104511, 6: 332552} peak GB 18.58 46s/step
+35 train KL 0.1211 soft budget residual 0.989 slack 9 k_r {3: 49304, 4: 3456720, 5: 4114192, 6: 334027} peak GB 18.58 46s/step
+40 train KL 0.155 soft budget residual 0.701 slack 5 k_r {3: 48479, 4: 3443716, 5: 4124197, 6: 334772} peak GB 18.58 46s/step
+45 train KL 0.1537 soft budget residual -0.553 slack 11 k_r {3: 47592, 4: 3434790, 5: 4130832, 6: 335636} peak GB 18.58 46s/step
+50 train KL 0.1079 soft budget residual -1.696 slack 6 k_r {3: 46874, 4: 3421069, 5: 4139951, 6: 337544} peak GB 18.58 46s/step
+final validation KL 0.40477293729782104 requested refinements 7935635 bits used 36549915 of budget 36549923 slack 8
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 4.1484375,
+ "ideal_bpw": 3.031026257983711,
+ "huffman_bpw": 3.0856638489098382,
+ "refined_frac": 0.008155184573140638,
+ "free_frac": 0.5136844834377026
+}
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.310%  free 51.6%  N=0.02163  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.387%  free 51.4%  N=0.02163  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.247%  free 52.2%  N=7.262e-07  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.557%  free 51.1%  N=3.108e-07  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 1.176%  free 51.4%  N=4.384e-05  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.313%  free 51.4%  N=2.501e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.429%  free 51.5%  N=3.739e-07  11.4s
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.666%  free 51.5%  N=0.2351  10.9s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.463%  free 51.3%  N=0.2357  10.7s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.127%  free 51.4%  N=1.422e-06  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.506%  free 51.2%  N=7.03e-07  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 1.041%  free 51.5%  N=8.835e-05  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.230%  free 51.5%  N=2.974e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.279%  free 51.9%  N=3.216e-05  11.5s
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.659%  free 51.4%  N=0.1916  11.0s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.662%  free 51.3%  N=0.192  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.810%  free 51.3%  N=1.889e-06  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.995%  free 51.4%  N=9.02e-07  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.863%  free 51.5%  N=0.0001408  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.180%  free 51.5%  N=3.771e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.102%  free 51.5%  N=5.593e-07  11.7s
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.772%  free 51.3%  N=0.1806  10.7s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.866%  free 51.3%  N=0.1817  10.1s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.038%  free 51.2%  N=2.969e-06  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.337%  free 51.4%  N=1.368e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.499%  free 51.5%  N=0.0002669  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.998%  free 51.5%  N=4.591e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.979%  free 51.5%  N=7.42e-07  11.6s
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.584%  free 51.3%  N=0.179  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.513%  free 51.2%  N=0.1799  10.6s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.862%  free 51.1%  N=5.264e-06  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.282%  free 51.3%  N=1.969e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.358%  free 51.4%  N=0.0003367  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.927%  free 51.4%  N=4.723e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.930%  free 51.4%  N=8.737e-07  11.7s
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.596%  free 51.3%  N=0.1883  10.9s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.185%  free 51.2%  N=0.189  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.590%  free 51.2%  N=8.716e-06  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.251%  free 51.2%  N=2.437e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.302%  free 51.4%  N=0.0003088  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.727%  free 51.4%  N=5.571e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.773%  free 51.4%  N=1.013e-06  11.8s
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.583%  free 51.2%  N=0.1699  10.6s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.108%  free 51.3%  N=0.1708  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.700%  free 51.1%  N=1.336e-05  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.474%  free 51.2%  N=2.791e-06  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.243%  free 51.3%  N=0.0003118  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.650%  free 51.4%  N=5.707e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.738%  free 51.3%  N=9.6e-07  11.5s
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.536%  free 51.3%  N=0.09284  10.7s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.026%  free 51.3%  N=0.0936  10.6s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.671%  free 51.1%  N=1.288e-05  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.345%  free 51.2%  N=3.076e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.247%  free 51.3%  N=0.0003315  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.637%  free 51.3%  N=6.269e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.759%  free 51.2%  N=1.086e-06  11.6s
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.608%  free 51.3%  N=0.1324  10.7s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.052%  free 51.4%  N=0.134  10.3s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.634%  free 51.1%  N=1.655e-05  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.392%  free 51.3%  N=3.223e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.243%  free 51.3%  N=0.0004075  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.705%  free 51.3%  N=6.83e-05  3.2s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.811%  free 51.3%  N=1.337e-06  11.6s
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.486%  free 51.3%  N=0.15  10.4s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.118%  free 51.2%  N=0.1515  10.3s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.870%  free 51.0%  N=1.314e-05  2.9s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.356%  free 51.3%  N=3.883e-06  2.8s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.292%  free 51.3%  N=0.0004566  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.803%  free 51.3%  N=7.719e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.960%  free 51.3%  N=1.679e-06  11.5s
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.511%  free 51.3%  N=0.1735  11.1s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.044%  free 51.3%  N=0.1744  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.516%  free 51.3%  N=1.171e-05  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.921%  free 51.3%  N=2.364e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.495%  free 51.3%  N=0.0004318  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.843%  free 51.3%  N=8.671e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.027%  free 51.3%  N=2.079e-06  11.6s
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.315%  free 51.3%  N=0.1671  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 0.688%  free 51.4%  N=0.1684  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.199%  free 51.0%  N=7.137e-06  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.598%  free 51.3%  N=2.642e-06  2.8s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.670%  free 51.4%  N=0.0003763  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.856%  free 51.3%  N=9.634e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.027%  free 51.4%  N=2.434e-06  11.3s
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.347%  free 51.2%  N=0.1795  10.8s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 0.740%  free 51.2%  N=0.1803  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.132%  free 51.2%  N=9.011e-06  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.553%  free 51.2%  N=4.452e-06  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.770%  free 51.4%  N=0.0002688  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.842%  free 51.4%  N=0.0001043  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.916%  free 51.5%  N=2.658e-06  11.4s
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.336%  free 51.2%  N=0.1786  11.0s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 0.807%  free 51.2%  N=0.1792  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.280%  free 51.2%  N=9.904e-06  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.545%  free 51.3%  N=6.003e-06  3.0s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.725%  free 51.4%  N=0.0002618  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.798%  free 51.4%  N=0.0001339  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.861%  free 51.5%  N=4.371e-06  11.7s
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.304%  free 51.2%  N=0.1191  10.9s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 0.800%  free 51.4%  N=0.1199  10.6s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.439%  free 51.1%  N=1.462e-05  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.681%  free 51.2%  N=1.547e-05  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.614%  free 51.4%  N=0.0003496  3.1s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.696%  free 51.4%  N=0.0001939  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.711%  free 51.4%  N=8.555e-06  11.9s
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.438%  free 51.2%  N=0.157  10.9s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.011%  free 51.4%  N=0.1578  10.7s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 1.692%  free 51.0%  N=4.718e-05  3.0s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 0.820%  free 51.3%  N=3.799e-05  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 0.531%  free 51.3%  N=0.0004501  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 0.577%  free 51.3%  N=0.0004597  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 0.899%  free 51.4%  N=8.212e-05  12.0s
+Quantization processing time: 1835.24
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=3, group_size=128, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=True, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='RCO', capture_nested=True, mask_dir='/home/nested-weight-rco/results/weight_rco_s0_low/rate/huff_frozen', skip_eval=True, nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-weight-rco/results/weight_rco_s0_low/rate/huff_replay', log_percol=False, per_tensor=False, rco_db_options=None, layer_options=None, start_block=0, resume_dump=None, rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+{'time': 1835.24}
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 4.1484375,
+ "ideal_bpw": 3.0179832309556347,
+ "huffman_bpw": 3.0769688867289444,
+ "refined_frac": 0.008155184573140638,
+ "free_frac": 0.5137225851930421
+}
+Token indices sequence length is longer than the specified maximum sequence length for this model (252853 > 131072). Running this sequence through the model will result in indexing errors
+{'actual_kl': 0.20653626322746277, 'effective': 6030482, 'eligible': 473186111}
+huff complete Thu Dec 17 21:49:28 UTC 2026

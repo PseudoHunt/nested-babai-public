@@ -51,7 +51,7 @@ if __name__ == '__main__':
     
     # evaluate
     print(args)
-    results = evaluate(llm, args)
+    results = {} if args.skip_eval else evaluate(llm, args)
     results['time'] = process_time
     print(results)
     if args.dump_dir:

@@ -41,7 +41,10 @@ def get_turboboa_arguments(**parser_kwargs):
     parser.add_argument('--replace', type=float, default=1, help='Value to be replaced for the Hessian diagonal elements corresponding to dead neurons')
 
     ## Nested-lattice refinement (flag-guarded; 'none' => stock TurboBoA)
-    parser.add_argument('--nested_arm', type=str, default='none', choices=['none', 'E3', 'E4', 'A', 'B', 'C', 'D'])
+    parser.add_argument('--nested_arm', type=str, default='none', choices=['none', 'E3', 'E4', 'A', 'B', 'C', 'D', 'RCO'])
+    parser.add_argument('--capture_nested', action='store_true')
+    parser.add_argument('--mask_dir', type=str)
+    parser.add_argument('--skip_eval', action='store_true')
     parser.add_argument('--nested_p', type=float, default=0.01, help='refined fraction target (arm A: per-tensor Fisher top-p; arm B: per-column top-k)')
     parser.add_argument('--nested_lambda', type=float, default=None, help='global threshold on gain/N_l (arms C, D)')
     parser.add_argument('--fisher_path', type=str, default=None, help='diagonal Fisher .pt (arms A, D)')
@@ -115,7 +118,14 @@ def get_turboboa_weight_quant_infos(args):
     if args.nested_arm != 'none':
         from quantizers.nested import NestedRounder
         assert args.w_bits in (2, 3), "nested path: --w_bits is the coarse grid (2 or 3); fine grid is derived (s_c/2, 2 z_c)"
-        turboboa_opts['nested'] = NestedRounder(args.nested_arm, p=args.nested_p, lam=args.nested_lambda, log_percol=args.log_percol)
+        turboboa_opts['nested'] = NestedRounder('A' if args.nested_arm == 'RCO' else args.nested_arm,
+            p=args.nested_p, lam=args.nested_lambda, log_percol=args.log_percol)
+        turboboa_opts['nested'].capture = args.capture_nested
+        if args.capture_nested or args.nested_arm == 'RCO':
+            assert args.w_bits == 3 and args.group_size == 128 and args.dump_dir
+            assert not (args.act_order_row or args.act_order_col or args.rco_db_options or args.layer_options)
+        if args.nested_arm == 'RCO':
+            assert args.mask_dir
     
     return qconfigs, turboboa_opts, hyperparams
 

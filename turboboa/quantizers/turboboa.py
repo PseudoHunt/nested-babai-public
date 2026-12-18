@@ -80,6 +80,9 @@ class TurboBoA:
             fisher = self.nested_fisher.reshape(W.shape).to(W.device).float() if self.nested_fisher is not None else None
             self.nested.begin_layer(W, H_in, H_out, mask=mask, fisher=fisher, maxq_c=int(self.quantizer.maxq.item()))
             self.dump['N'] = self.nested.N
+            if self.nested.capture:
+                self.nested.coarse = torch.empty_like(W, dtype=torch.uint8)
+                self.nested.fine = torch.empty_like(W, dtype=torch.uint8)
         self._n_heads_w = W.shape[0]
         self._ex = None
 
@@ -108,6 +111,10 @@ class TurboBoA:
         d_out, d_in = self.org_shape
         if self.nested is not None:
             ex = self._ex
+            if self.nested.capture:
+                self.dump['coarse'] = self.nested.coarse.reshape(d_out, d_in).cpu()
+                self.dump['fine'] = self.nested.fine.reshape(d_out, d_in).cpu()
+                del self.nested.coarse, self.nested.fine
             self.dump['q4'] = ex['q4'].reshape(d_out, d_in).to(torch.uint8).cpu()
             self.dump['refine'] = ex['refine'].reshape(d_out, d_in).cpu()
             self.dump['free'] = ex['free'].reshape(d_out, d_in).cpu()
@@ -115,7 +122,10 @@ class TurboBoA:
             self.dump['bits'] = int(self.quantizer.n_bits) + 1      # stored codes are (b+1)-bit
             self.dump['zero_bits'] = int(self.quantizer.n_bits)     # but the stored zero is the coarse b-bit one
         else:
-            self.dump['q'] = quantize(Q, scale, zero, self.quantizer.maxq).reshape(d_out, d_in).to(torch.uint8).cpu()
+            sc_, ze_ = scale.reshape(d_out, -1, 1), zero.reshape(d_out, -1, 1)       # robust to the per-channel scale layout
+            q_ = quantize(Q.reshape(d_out, sc_.shape[1], -1), sc_, ze_, self.quantizer.maxq)
+            assert (sc_ * (q_ - ze_) - Q.reshape(q_.shape)).abs().max() <= 1e-4 * max(Q.abs().max().item(), 1e-8) + 1e-6, "dump codes do not reproduce Q"
+            self.dump['q'] = q_.reshape(d_out, d_in).to(torch.uint8).cpu()
             self.dump['bits'] = int(self.quantizer.n_bits)
             self.dump['zero_bits'] = int(self.quantizer.n_bits)
         self.dump['scale'] = scale.reshape(d_out, -1).cpu()   # [d_out, n_groups]  (coarse scale s_c on the nested path)

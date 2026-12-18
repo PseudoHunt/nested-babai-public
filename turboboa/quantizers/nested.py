@@ -19,6 +19,7 @@ ARMS = ("E3", "E4", "A", "B", "C", "D")
 class NestedRounder:
     def __init__(self, arm, p=0.01, lam=None, log_percol=False):
         assert arm in ARMS, arm
+        self.capture = False
         self.arm = arm
         self.p = float(p)
         self.lam = float(lam) if lam is not None else None
@@ -75,6 +76,11 @@ class NestedRounder:
             gain = gain * r_i
         gain = gain.clamp_min_(0)
         free = (q_f == 2 * q_c)
+
+        if self.capture:
+            rs, g, c1 = sub
+            self.coarse[:, rs, g, c1] = (2 * q_c).squeeze(-1).to(torch.uint8)
+            self.fine[:, rs, g, c1] = q_f.squeeze(-1).to(torch.uint8)
 
         arm = self.arm
         if arm == "E3":

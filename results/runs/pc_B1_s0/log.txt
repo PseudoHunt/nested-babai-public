@@ -1,0 +1,261 @@
+[run.sh] pc_B1_s0 seed=0 w=3 group=-1 qparam='--adaptive_qparam' extra: --nested_arm B --nested_p 0.01
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.8%  N=0.02163  7.2s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.6%  N=0.02163  6.3s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 51.8%  N=7.262e-07  2.1s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.6%  N=3.108e-07  2.1s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.7%  N=4.384e-05  3.9s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.6%  N=2.501e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.7%  N=3.739e-07  13.4s
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.8%  N=0.2379  7.1s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.6%  N=0.2385  6.4s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.9%  N=1.466e-06  2.0s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.6%  N=7.179e-07  2.2s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.7%  N=8.923e-05  3.8s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.7%  N=2.978e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.6%  N=2.414e-05  13.5s
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.7%  N=0.1773  7.1s
+>>> Layer: self_attn.k_proj
+    refined 0.999%  free 50.6%  N=0.1777  6.3s
+>>> Layer: self_attn.v_proj
+    refined 0.999%  free 50.8%  N=2.46e-06  2.1s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.7%  N=9.718e-07  2.2s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0001604  3.9s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.7%  N=3.976e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.6%  N=5.928e-07  13.4s
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.6%  N=0.1902  7.0s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.4%  N=0.1914  6.2s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.8%  N=3.184e-06  2.1s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.7%  N=1.417e-06  2.2s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0002908  3.9s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.7%  N=4.725e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.5%  N=7.674e-07  13.3s
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.5%  N=0.1865  7.1s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.6%  N=0.1875  6.4s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.7%  N=5.183e-06  2.1s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.8%  N=1.907e-06  2.2s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0003525  3.9s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.7%  N=4.822e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.5%  N=8.874e-07  13.4s
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.6%  N=0.2131  7.0s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.6%  N=0.214  6.4s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.9%  N=8.141e-06  2.1s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.7%  N=2.306e-06  2.1s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0003092  3.9s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.7%  N=5.596e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.6%  N=1.014e-06  13.4s
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.6%  N=0.1771  7.1s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.5%  N=0.178  6.3s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.8%  N=1.298e-05  2.1s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.6%  N=2.736e-06  2.1s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.5%  N=0.0003089  3.9s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.6%  N=5.69e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.5%  N=9.603e-07  13.4s
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.6%  N=0.09447  7.0s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.6%  N=0.09528  6.3s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.7%  N=1.266e-05  2.0s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.8%  N=3.05e-06  2.1s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0003281  3.9s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.6%  N=6.231e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.5%  N=1.08e-06  13.4s
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.6%  N=0.136  7.0s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.6%  N=0.1375  6.1s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.7%  N=1.631e-05  2.0s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.8%  N=3.192e-06  2.2s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.5%  N=0.0004082  3.9s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.7%  N=6.81e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.5%  N=1.326e-06  13.2s
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.6%  N=0.1541  7.0s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.4%  N=0.1556  6.2s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.6%  N=1.293e-05  2.0s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.7%  N=3.873e-06  2.1s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.5%  N=0.0004473  3.8s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.7%  N=7.598e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.5%  N=1.627e-06  13.2s
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.6%  N=0.1794  6.9s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.6%  N=0.1803  6.2s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.8%  N=1.161e-05  2.0s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.8%  N=2.339e-06  2.1s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0004379  3.8s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.6%  N=8.656e-05  3.8s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.5%  N=2.057e-06  13.3s
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.6%  N=0.1809  7.0s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.5%  N=0.1822  6.1s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.8%  N=7.131e-06  2.0s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.9%  N=2.648e-06  2.1s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0003779  3.8s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.7%  N=9.536e-05  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.7%  N=2.378e-06  13.2s
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.6%  N=0.1947  7.1s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.9%  N=0.1955  6.4s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.7%  N=9.421e-06  2.0s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.8%  N=4.293e-06  2.2s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0002669  3.9s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.6%  N=0.0001024  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.7%  N=2.562e-06  13.4s
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.6%  N=0.1978  6.9s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 50.7%  N=0.1984  6.2s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.9%  N=9.618e-06  2.1s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.7%  N=5.491e-06  2.1s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0002631  3.9s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.7%  N=0.000133  3.8s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.7%  N=4.284e-06  13.3s
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.5%  N=0.1311  7.0s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 52.0%  N=0.1319  6.1s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.7%  N=1.453e-05  2.0s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.6%  N=1.533e-05  2.1s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0003486  3.8s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.6%  N=0.0001923  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.7%  N=8.4e-06  13.2s
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+>>> Layer: self_attn.q_proj
+    refined 1.000%  free 50.4%  N=0.1687  7.1s
+>>> Layer: self_attn.k_proj
+    refined 1.000%  free 51.7%  N=0.1695  6.3s
+>>> Layer: self_attn.v_proj
+    refined 1.000%  free 50.5%  N=4.661e-05  2.0s
+>>> Layer: self_attn.o_proj
+    refined 1.000%  free 50.9%  N=3.813e-05  2.1s
+>>> Layer: mlp.gate_proj
+    refined 1.000%  free 50.6%  N=0.0004406  3.8s
+>>> Layer: mlp.up_proj
+    refined 1.000%  free 50.6%  N=0.0004534  3.9s
+>>> Layer: mlp.down_proj
+    refined 1.000%  free 50.9%  N=6.754e-05  13.4s
+Quantization processing time: 1322.859
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=3, group_size=-1, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=False, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='B', capture_nested=False, mask_dir=None, skip_eval=False, nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-weight-rco/results/runs/pc_B1_s0', log_percol=False, per_tensor=False, rco_db_options=None, layer_options=None, start_block=0, resume_dump=None, rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+ppl performance
+load calibration from cache/testloader_llama_wikitext2_2048.cache
+wikitext2 : 12.987
+load calibration from cache/testloader_llama_c4-new_2048.cache
+c4-new : 22.578
+zero-shot performance
+{'wikitext2': 12.987, 'c4-new': 22.578, 'time': 1322.859}
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 4.007357893318965,
+ "ideal_bpw": 2.8302328822807734,
+ "huffman_bpw": 2.8724709975308387,
+ "refined_frac": 0.009999854811306658,
+ "free_frac": 0.5062772086982069
+}

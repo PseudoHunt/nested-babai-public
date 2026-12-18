@@ -1,0 +1,368 @@
+[run.sh] pc_w3_s0 seed=0 w=3 group=-1 qparam='--adaptive_qparam --refine_qparam' extra: 
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+Quantization processing time: 1136.716
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=3, group_size=-1, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=True, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='none', capture_nested=False, mask_dir=None, skip_eval=False, nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-weight-rco/results/runs/pc_w3_s0', log_percol=False, per_tensor=False, rco_db_options=None, layer_options=None, start_block=0, resume_dump=None, rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+ppl performance
+load calibration from cache/testloader_llama_wikitext2_2048.cache
+wikitext2 : 15.233
+load calibration from cache/testloader_llama_c4-new_2048.cache
+c4-new : 26.099
+zero-shot performance
+{'wikitext2': 15.233, 'c4-new': 26.099, 'time': 1136.716}
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 3.0073578933189653,
+ "ideal_bpw": 2.7692922615827884,
+ "huffman_bpw": 2.7998955588916252,
+ "refined_frac": null,
+ "free_frac": null
+}
+| run | Arm | p / λ | seed | refined % | nominal bpw | ideal bpw | Huffman bpw | wiki2 PPL | c4-new PPL | time (s) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| A_p1_s0 | A [3→4] | p=0.01 | 0 | 1.00 | 4.148 | 3.008 | 3.071 | 11.855 | 19.703 | 1234 |
+| A_p1_s1 | A [3→4] | p=0.01 | 1 | 1.00 | 4.148 | 3.008 | 3.071 | 11.863 | 19.621 | 1227 |
+| B_p1_s0 | B [3→4] | p=0.01 | 0 | 1.00 | 4.148 | 3.027 | 3.076 | 11.782 | 19.513 | 1456 |
+| B_p1_s1 | B [3→4] | p=0.01 | 1 | 1.00 | 4.148 | 3.027 | 3.075 | 11.761 | 19.434 | 1275 |
+| C_l0.0759_s0 | C [3→4] | λ=0.07593 | 0 | 1.00 | 4.148 | 3.031 | 3.086 | 11.743 | 19.410 | 1383 |
+| C_l0.0759_s1 | C [3→4] | λ=0.07593 | 1 | 0.98 | 4.148 | 3.030 | 3.085 | 11.735 | 19.242 | 1228 |
+| b2_A_p1_s0 | A [2→3] | p=0.01 | 0 | 1.00 | 3.141 | 2.140 | 2.343 | 71.052 | 138.817 | 1301 |
+| b2_B_p045_s0 | B [2→3] | p=0.0045 | 0 | 0.45 | 3.141 | 2.133 | 2.337 | 43.301 | 125.894 | 1332 |
+| b2_B_p1_s0 | B [2→3] | p=0.01 | 0 | 1.00 | 3.141 | 2.164 | 2.346 | 37.305 | 93.568 | 1546 |
+| b2_C_l0.2585_s0 | C [2→3] | λ=0.2585 | 0 | 0.99 | 3.141 | 2.165 | 2.349 | 36.053 | 91.455 | 1295 |
+| b2_e2_s0 | E2 (coarse only) [2→3] | λ=∞ | 0 |  | 3.141 | 2.099 | 2.141 | 109.221 | 233.458 | 1278 |
+| b2_e3_s0 | E3 (all fine) [2→3] | λ=0 | 0 | 100.00 | 3.141 | 3.064 | 3.100 | 18.360 | 31.304 | 1275 |
+| b2_w2_s0 | native W2 | — | 0 |  | 2.141 | 2.099 | 2.141 | 109.221 | 233.458 | 1139 |
+| e3_s0 | E3 (coarse only) [3→4] | λ=∞ | 0 |  | 4.148 | 2.966 | 2.996 | 12.011 | 20.115 | 1205 |
+| e4_s0 | E4 (all fine) [3→4] | λ=0 | 0 | 100.00 | 4.148 | 3.946 | 3.982 | 10.533 | 16.346 | 1092 |
+| local_C_l0.0759_s0 | C [3→4] | λ=0.07593 | 0 | 0.99 | 4.148 | 3.031 | 3.086 | 11.735 | 19.456 | 1589 |
+| local_C_p8_s0 | C [3→4] | λ=0.02467 | 0 | 7.99 | 4.148 | 3.315 | 3.361 | 11.276 | 18.298 | 2762 |
+| local_rco_nested_s0 | native W3 | — | 0 | 1.39 | 3.920 | 3.302 | 3.343 | 10.989 | 17.713 | 1416 |
+| local_w3_rtn_s0 | native W3 | — | 0 |  | 3.148 | 2.737 | 2.782 | 13.821 | 25.672 | 1267 |
+| local_w3_s0 | native W3 | — | 0 |  | 3.148 | 2.966 | 2.996 | 12.034 | 20.146 | 1272 |
+| local_w4_ra1.36_s0 | native W4 | — | 0 |  | 4.156 | 3.383 | 3.422 | 10.988 | 17.590 | 1793 |
+| local_w4_rtn_s0 | native W4 | — | 0 |  | 4.156 | 3.775 | 3.801 | 11.091 | 19.336 | 1124 |
+| local_w4_step1.4_s0 | native W4 | — | 0 |  | 4.156 | 3.389 | 3.427 | 10.943 | 17.361 | 1959 |
+| pc_B1_s0 | B [3→4] | p=0.01 | 0 | 1.00 | 4.007 | 2.831 | 2.873 | 30.262 | 55.765 | 1331 |
+| pc_w3_s0 | native W3 | — | 0 |  | 3.007 | 2.769 | 2.800 | 15.233 | 26.099 | 1137 |
+| pt_A_p1_s0 | A [3→4] | p=0.01 | 0 | 1.00 | 4.000 | 2.485 | 2.550 | 41.978 | 176.365 | 987 |
+| pt_B_p1_s0 | B [3→4] | p=0.01 | 0 | 1.00 | 4.000 | 2.503 | 2.567 | 43.798 | 145.209 | 1204 |
+| pt_w3_s0 | native W3 | — | 0 |  | 3.000 | 2.454 | 2.520 | 65.031 | 294.899 | 805 |
+| w3_s0 | native W3 | — | 0 |  | 3.148 | 2.966 | 2.996 | 12.011 | 20.115 | 1059 |
+| w3_s0_a30 | native W3 | — | 0 |  | 3.148 | 2.966 | 2.996 | 12.034 | 20.146 | 1307 |
+| w4_s0 | native W4 | — | 0 |  | 4.156 | 3.875 | 3.902 | 10.224 | 15.428 | 892 |
+
+[run.sh] pc_w4_s0 seed=0 w=4 group=-1 qparam='--adaptive_qparam --refine_qparam' extra: 
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 3-th Transformer Block.... (3/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 4-th Transformer Block.... (4/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 5-th Transformer Block.... (5/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 6-th Transformer Block.... (6/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 7-th Transformer Block.... (7/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 8-th Transformer Block.... (8/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 9-th Transformer Block.... (9/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 10-th Transformer Block.... (10/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 11-th Transformer Block.... (11/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 12-th Transformer Block.... (12/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 13-th Transformer Block.... (13/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 14-th Transformer Block.... (14/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 15-th Transformer Block.... (15/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+>>>> Quantizing 16-th Transformer Block.... (16/16)
+>>> Layer: self_attn.q_proj
+>>> Layer: self_attn.k_proj
+>>> Layer: self_attn.v_proj
+>>> Layer: self_attn.o_proj
+>>> Layer: mlp.gate_proj
+>>> Layer: mlp.up_proj
+>>> Layer: mlp.down_proj
+Quantization processing time: 1042.76
+Namespace(cache_dir='cache', print_memory_usage=False, llm_path='/home/models/llama-3.2-1b', tokenizer_path='/home/models/llama-3.2-1b', eval_fp=False, calib_data='wikitext2', nsamples=128, seqlen=2048, seed=0, w_bits=4, group_size=-1, w_sym=False, qparam_comput='Hessian', block_v=True, n_quant_rows=16, consider_dX=True, alpha=0.25, adaptive_qparam=True, refine_qparam=True, n_iters=1, act_order_col=False, act_order_row=False, replace=0.00048828125, nested_arm='none', capture_nested=False, mask_dir=None, skip_eval=False, nested_p=0.01, nested_lambda=None, fisher_path=None, dump_dir='/home/nested-weight-rco/results/runs/pc_w4_s0', log_percol=False, per_tensor=False, rco_db_options=None, layer_options=None, start_block=0, resume_dump=None, rtn_scales=False, scale_mult=None, rate_kappa=None, rate_ref_mult=1.0, rate_ref=None, lm_eval=False, tasks=['piqa', 'hellaswag', 'arc_easy', 'arc_challenge', 'winogrande', 'lambada_openai', 'lambada_standard', 'openbookqa', 'boolq'], lm_eval_batch_size='auto', llm_name='llama-3.2-1b', llm_type='llama', tokenizer_cls=<class 'transformers.models.auto.tokenization_auto.AutoTokenizer'>)
+ppl performance
+load calibration from cache/testloader_llama_wikitext2_2048.cache
+wikitext2 : 10.614
+load calibration from cache/testloader_llama_c4-new_2048.cache
+c4-new : 16.438
+zero-shot performance
+{'wikitext2': 10.614, 'c4-new': 16.438, 'time': 1042.76}
+{
+ "n_weights": 973078528,
+ "n_tensors": 112,
+ "nominal_bpw": 4.007745150862069,
+ "ideal_bpw": 3.580766107866493,
+ "huffman_bpw": 3.606868709983497,
+ "refined_frac": null,
+ "free_frac": null
+}
+| run | Arm | p / λ | seed | refined % | nominal bpw | ideal bpw | Huffman bpw | wiki2 PPL | c4-new PPL | time (s) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| A_p1_s0 | A [3→4] | p=0.01 | 0 | 1.00 | 4.148 | 3.008 | 3.071 | 11.855 | 19.703 | 1234 |
+| A_p1_s1 | A [3→4] | p=0.01 | 1 | 1.00 | 4.148 | 3.008 | 3.071 | 11.863 | 19.621 | 1227 |
+| B_p1_s0 | B [3→4] | p=0.01 | 0 | 1.00 | 4.148 | 3.027 | 3.076 | 11.782 | 19.513 | 1456 |
+| B_p1_s1 | B [3→4] | p=0.01 | 1 | 1.00 | 4.148 | 3.027 | 3.075 | 11.761 | 19.434 | 1275 |
+| C_l0.0759_s0 | C [3→4] | λ=0.07593 | 0 | 1.00 | 4.148 | 3.031 | 3.086 | 11.743 | 19.410 | 1383 |
+| C_l0.0759_s1 | C [3→4] | λ=0.07593 | 1 | 0.98 | 4.148 | 3.030 | 3.085 | 11.735 | 19.242 | 1228 |
+| b2_A_p1_s0 | A [2→3] | p=0.01 | 0 | 1.00 | 3.141 | 2.140 | 2.343 | 71.052 | 138.817 | 1301 |
+| b2_B_p045_s0 | B [2→3] | p=0.0045 | 0 | 0.45 | 3.141 | 2.133 | 2.337 | 43.301 | 125.894 | 1332 |
+| b2_B_p1_s0 | B [2→3] | p=0.01 | 0 | 1.00 | 3.141 | 2.164 | 2.346 | 37.305 | 93.568 | 1546 |
+| b2_C_l0.2585_s0 | C [2→3] | λ=0.2585 | 0 | 0.99 | 3.141 | 2.165 | 2.349 | 36.053 | 91.455 | 1295 |
+| b2_e2_s0 | E2 (coarse only) [2→3] | λ=∞ | 0 |  | 3.141 | 2.099 | 2.141 | 109.221 | 233.458 | 1278 |
+| b2_e3_s0 | E3 (all fine) [2→3] | λ=0 | 0 | 100.00 | 3.141 | 3.064 | 3.100 | 18.360 | 31.304 | 1275 |
+| b2_w2_s0 | native W2 | — | 0 |  | 2.141 | 2.099 | 2.141 | 109.221 | 233.458 | 1139 |
+| e3_s0 | E3 (coarse only) [3→4] | λ=∞ | 0 |  | 4.148 | 2.966 | 2.996 | 12.011 | 20.115 | 1205 |
+| e4_s0 | E4 (all fine) [3→4] | λ=0 | 0 | 100.00 | 4.148 | 3.946 | 3.982 | 10.533 | 16.346 | 1092 |
+| local_C_l0.0759_s0 | C [3→4] | λ=0.07593 | 0 | 0.99 | 4.148 | 3.031 | 3.086 | 11.735 | 19.456 | 1589 |
+| local_C_p8_s0 | C [3→4] | λ=0.02467 | 0 | 7.99 | 4.148 | 3.315 | 3.361 | 11.276 | 18.298 | 2762 |
+| local_rco_nested_s0 | native W3 | — | 0 | 1.39 | 3.920 | 3.302 | 3.343 | 10.989 | 17.713 | 1416 |
+| local_w3_rtn_s0 | native W3 | — | 0 |  | 3.148 | 2.737 | 2.782 | 13.821 | 25.672 | 1267 |
+| local_w3_s0 | native W3 | — | 0 |  | 3.148 | 2.966 | 2.996 | 12.034 | 20.146 | 1272 |
+| local_w4_ra1.36_s0 | native W4 | — | 0 |  | 4.156 | 3.383 | 3.422 | 10.988 | 17.590 | 1793 |
+| local_w4_rtn_s0 | native W4 | — | 0 |  | 4.156 | 3.775 | 3.801 | 11.091 | 19.336 | 1124 |
+| local_w4_step1.4_s0 | native W4 | — | 0 |  | 4.156 | 3.389 | 3.427 | 10.943 | 17.361 | 1959 |
+| pc_B1_s0 | B [3→4] | p=0.01 | 0 | 1.00 | 4.007 | 2.831 | 2.873 | 30.262 | 55.765 | 1331 |
+| pc_w3_s0 | native W3 | — | 0 |  | 3.007 | 2.769 | 2.800 | 15.233 | 26.099 | 1137 |
+| pc_w4_s0 | native W4 | — | 0 |  | 4.008 | 3.581 | 3.607 | 10.614 | 16.438 | 1043 |
+| pt_A_p1_s0 | A [3→4] | p=0.01 | 0 | 1.00 | 4.000 | 2.485 | 2.550 | 41.978 | 176.365 | 987 |
+| pt_B_p1_s0 | B [3→4] | p=0.01 | 0 | 1.00 | 4.000 | 2.503 | 2.567 | 43.798 | 145.209 | 1204 |
+| pt_w3_s0 | native W3 | — | 0 |  | 3.000 | 2.454 | 2.520 | 65.031 | 294.899 | 805 |
+| w3_s0 | native W3 | — | 0 |  | 3.148 | 2.966 | 2.996 | 12.011 | 20.115 | 1059 |
+| w3_s0_a30 | native W3 | — | 0 |  | 3.148 | 2.966 | 2.996 | 12.034 | 20.146 | 1307 |
+| w4_s0 | native W4 | — | 0 |  | 4.156 | 3.875 | 3.902 | 10.224 | 15.428 | 892 |
+
+perchannel batch done Fri Dec 18 06:24:53 UTC 2026

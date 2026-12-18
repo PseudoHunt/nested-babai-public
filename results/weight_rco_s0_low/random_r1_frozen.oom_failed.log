@@ -1,0 +1,16 @@
+eligible 473223187 K 9660411 soft count 9660412.0
+Token indices sequence length is longer than the specified maximum sequence length for this model (252853 > 131072). Running this sequence through the model will result in indexing errors
+Traceback (most recent call last):
+  File "/home/nested-weight-rco/turboboa/../scripts/weight_rco.py", line 232, in <module>
+    run(a)
+  File "/home/nested-weight-rco/turboboa/../scripts/weight_rco.py", line 158, in run
+    start = evaluate(pick(a,k))
+  File "/home/nested-babai/venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/nested-weight-rco/turboboa/../scripts/weight_rco.py", line 147, in evaluate
+    return float(np.mean([kl(x).item() for x in valid]))
+  File "/home/nested-weight-rco/turboboa/../scripts/weight_rco.py", line 147, in <listcomp>
+    return float(np.mean([kl(x).item() for x in valid]))
+  File "/home/nested-weight-rco/turboboa/../scripts/weight_rco.py", line 142, in kl
+    return (t.exp()*(t-y)).sum(-1).mean()
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1002.00 MiB. GPU 0 has a total capacity of 23.60 GiB of which 358.44 MiB is free. Including non-PyTorch memory, this process has 23.24 GiB memory in use. Of the allocated memory 21.31 GiB is allocated by PyTorch, and 1.65 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

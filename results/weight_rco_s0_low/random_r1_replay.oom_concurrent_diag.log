@@ -1,0 +1,46 @@
+load calibration from cache/calib_llama_wikitext2_128_2048_0.cache
+Start quantization
+>>>> Quantizing 1-th Transformer Block.... (1/16)
+--------------------------------------------------
+>>> Layer: self_attn.q_proj
+NOT supported for group-wise quantization yet
+    refined 0.330%  free 51.6%  N=0.02163  10.9s
+--------------------------------------------------
+>>> Layer: self_attn.k_proj
+NOT supported for group-wise quantization yet
+    refined 1.454%  free 51.4%  N=0.02163  10.5s
+--------------------------------------------------
+>>> Layer: self_attn.v_proj
+NOT supported for group-wise quantization yet
+    refined 2.338%  free 52.2%  N=7.262e-07  3.1s
+--------------------------------------------------
+>>> Layer: self_attn.o_proj
+NOT supported for group-wise quantization yet
+    refined 1.742%  free 51.0%  N=3.108e-07  2.9s
+--------------------------------------------------
+>>> Layer: mlp.gate_proj
+NOT supported for group-wise quantization yet
+    refined 1.447%  free 51.4%  N=4.384e-05  3.2s
+--------------------------------------------------
+>>> Layer: mlp.up_proj
+NOT supported for group-wise quantization yet
+    refined 1.569%  free 51.4%  N=2.501e-05  3.1s
+--------------------------------------------------
+>>> Layer: mlp.down_proj
+NOT supported for group-wise quantization yet
+    refined 1.685%  free 51.5%  N=3.739e-07  13.0s
+>>>> Quantizing 2-th Transformer Block.... (2/16)
+Traceback (most recent call last):
+  File "/home/nested-weight-rco/turboboa/main.py", line 48, in <module>
+    turboboa_fwrd(llm, calib_data, qconfigs, turboboa_opts, hyperparams, args)
+  File "/home/nested-babai/venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/nested-weight-rco/turboboa/quantize.py", line 75, in turboboa_fwrd
+    fp_inps = compute_Hessian(transformer_block, n_heads, n_kv_heads, head_dim, wrappers, quant_inps, fp_inps, block_kwargs, block_v, rotary_matrix)
+  File "/home/nested-babai/venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/nested-weight-rco/turboboa/quantize.py", line 196, in compute_Hessian
+    XXT_value, n_data_in_value = compute_cov(XXT_value, n_data_in_value, quant_inp_value)
+  File "/home/nested-weight-rco/turboboa/utils/hessian_utils.py", line 79, in compute_cov
+    cov += (2 / n_data) * (data_1.float() @ data_2.float().transpose(-1, -2))
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 512.00 MiB. GPU 0 has a total capacity of 23.60 GiB of which 460.88 MiB is free. Including non-PyTorch memory, this process has 7.11 GiB memory in use. Process 5515 has 16.03 GiB memory in use. Of the allocated memory 6.13 GiB is allocated by PyTorch, and 685.10 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

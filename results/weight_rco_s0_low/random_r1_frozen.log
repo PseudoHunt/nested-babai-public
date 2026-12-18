@@ -1,0 +1,10 @@
+eligible 473223187 K 9660411 soft count 9660411.542591702
+Token indices sequence length is longer than the specified maximum sequence length for this model (252853 > 131072). Running this sequence through the model will result in indexing errors
+initial validation KL 0.22131435573101044
+1 train KL 0.23397833108901978 soft_count 9660411.51303692 peak GB 21.847649792
+10 train KL 0.15925121307373047 soft_count 9660410.626120092 peak GB 21.847649792
+20 train KL 0.18480904400348663 soft_count 9660410.505655408 peak GB 21.847649792
+30 train KL 0.1609429121017456 soft_count 9660410.957425743 peak GB 21.847649792
+40 train KL 0.14302459731698036 soft_count 9660411.534739355 peak GB 21.847649792
+50 train KL 0.127225149422884 soft_count 9660411.359768627 peak GB 21.847649792
+final validation KL 0.43337669409811497

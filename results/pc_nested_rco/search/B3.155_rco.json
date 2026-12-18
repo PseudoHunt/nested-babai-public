@@ -1,0 +1,562 @@
+{
+ "layers.00.mlp.down_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.00.mlp.gate_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.00.mlp.up_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.00.self_attn.k_proj": {
+  "name": "n3_l15",
+  "w_bits": 3,
+  "lam": 0.0165863037109375
+ },
+ "layers.00.self_attn.o_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.00.self_attn.q_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.00.self_attn.v_proj": {
+  "name": "n3_l15",
+  "w_bits": 3,
+  "lam": 0.0165863037109375
+ },
+ "layers.01.mlp.down_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.01.mlp.gate_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.01.mlp.up_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.01.self_attn.k_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.01.self_attn.o_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.01.self_attn.q_proj": {
+  "name": "n3_l15",
+  "w_bits": 3,
+  "lam": 0.0165863037109375
+ },
+ "layers.01.self_attn.v_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.02.mlp.down_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.02.mlp.gate_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.02.mlp.up_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.02.self_attn.k_proj": {
+  "name": "n3_l15",
+  "w_bits": 3,
+  "lam": 0.0165863037109375
+ },
+ "layers.02.self_attn.o_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.02.self_attn.q_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.02.self_attn.v_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.03.mlp.down_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.03.mlp.gate_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.03.mlp.up_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.03.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.03.self_attn.o_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.03.self_attn.q_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.03.self_attn.v_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.04.mlp.down_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.04.mlp.gate_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.04.mlp.up_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.04.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.04.self_attn.o_proj": {
+  "name": "n3_l15",
+  "w_bits": 3,
+  "lam": 0.0165863037109375
+ },
+ "layers.04.self_attn.q_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.04.self_attn.v_proj": {
+  "name": "n3_l15",
+  "w_bits": 3,
+  "lam": 0.0165863037109375
+ },
+ "layers.05.mlp.down_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.05.mlp.gate_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.05.mlp.up_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.05.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.05.self_attn.o_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.05.self_attn.q_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.05.self_attn.v_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.06.mlp.down_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.06.mlp.gate_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.06.mlp.up_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.06.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.06.self_attn.o_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.06.self_attn.q_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.06.self_attn.v_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.07.mlp.down_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.07.mlp.gate_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.07.mlp.up_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.07.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.07.self_attn.o_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.07.self_attn.q_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.07.self_attn.v_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.08.mlp.down_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.08.mlp.gate_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.08.mlp.up_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.08.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.08.self_attn.o_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.08.self_attn.q_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.08.self_attn.v_proj": {
+  "name": "n3_l15",
+  "w_bits": 3,
+  "lam": 0.0165863037109375
+ },
+ "layers.09.mlp.down_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.09.mlp.gate_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.09.mlp.up_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.09.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.09.self_attn.o_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.09.self_attn.q_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.09.self_attn.v_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.10.mlp.down_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.10.mlp.gate_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.10.mlp.up_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.10.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.10.self_attn.o_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.10.self_attn.q_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.10.self_attn.v_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.11.mlp.down_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.11.mlp.gate_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.11.mlp.up_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.11.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.11.self_attn.o_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.11.self_attn.q_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.11.self_attn.v_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.12.mlp.down_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.12.mlp.gate_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.12.mlp.up_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.12.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.12.self_attn.o_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.12.self_attn.q_proj": {
+  "name": "n3_l15",
+  "w_bits": 3,
+  "lam": 0.0165863037109375
+ },
+ "layers.12.self_attn.v_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.13.mlp.down_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.13.mlp.gate_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.13.mlp.up_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.13.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.13.self_attn.o_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.13.self_attn.q_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.13.self_attn.v_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.14.mlp.down_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.14.mlp.gate_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.14.mlp.up_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.14.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.14.self_attn.o_proj": {
+  "name": "w3",
+  "w_bits": 3,
+  "lam": null
+ },
+ "layers.14.self_attn.q_proj": {
+  "name": "n3_l15",
+  "w_bits": 3,
+  "lam": 0.0165863037109375
+ },
+ "layers.14.self_attn.v_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.15.mlp.down_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.15.mlp.gate_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.15.mlp.up_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.15.self_attn.k_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ },
+ "layers.15.self_attn.o_proj": {
+  "name": "n3_l1",
+  "w_bits": 3,
+  "lam": 0.08447265625
+ },
+ "layers.15.self_attn.q_proj": {
+  "name": "n3_l8",
+  "w_bits": 3,
+  "lam": 0.02667236328125
+ },
+ "layers.15.self_attn.v_proj": {
+  "name": "w4",
+  "w_bits": 4,
+  "lam": null
+ }
+}

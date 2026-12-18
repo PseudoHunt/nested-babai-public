@@ -51,6 +51,12 @@ def turboboa_fwrd(llm, calib_data, qconfigs, turboboa_opts: dict, hyperparams: d
             wrappers[name].quantizer = MinMaxQuantizer()
             wrappers[name].quantizer.configure(qconfigs["w_bits"], per_channel=True, group_size=qconfigs["group_size"], sym=qconfigs["w_sym"], mse=False)
             wrappers[name].quantizer.find_params(wrappers[name].layer.weight.data)
+            if args.nested_arm == 'RCO':
+                key = f'layers.{i:02d}.{name}'
+                with np.load(os.path.join(args.mask_dir, key + '.npz')) as d:
+                    assert tuple(d['codes'].shape) == tuple(fp_layer.weight.shape)
+                    m = np.unpackbits(d['refine'], count=fp_layer.weight.numel())
+                    wrappers[name].nested_mask = torch.from_numpy(m.reshape(fp_layer.weight.shape)).bool()
             # nested arms A / D: attach the static Fisher (mask or weighting) for this tensor
             fisher = getattr(args, 'fisher_dict', None)
             if fisher is not None:
@@ -394,6 +400,9 @@ def save_layer_dump(args, block_idx, name, dump, wall):
                zero_bits=np.int64(dump.get('zero_bits', 3 if 'q4' in dump else dump['bits'])),
                n_qparams=np.int64(1 if dump.get('per_tensor') else dump['scale'].numel()))
     row = dict(layer=key, d_out=int(codes.shape[0]), d_in=int(codes.shape[1]), wall=round(wall, 2), bits=int(dump['bits']))
+    if 'coarse' in dump:
+        out.update(coarse=dump['coarse'].numpy(), fine=dump['fine'].numpy(),
+                   gain_fp32=dump['gain_over_N'].numpy().astype(np.float32))
     if 'refine' in dump:
         refine = dump['refine'].numpy()
         free = dump['free'].numpy()
@@ -457,8 +466,11 @@ def skip_block(args, block_idx, block, layers, quant_inps, fp_inps, block_kwargs
             fp_inps[j] = block(fp_inps[j].unsqueeze(0), **kw)[0]
     for name, layer in layers.items():
         d = np.load(os.path.join(args.resume_dump, f"layers.{block_idx:02d}.{name}.npz"))
-        assert int(d["bits"]) == int(d["zero_bits"]), "resume dump must be a native-grid run"
+        nested34 = (int(d["bits"]), int(d["zero_bits"])) == (4, 3)
+        assert nested34 or int(d["bits"]) == int(d["zero_bits"])
         q, s, z = (torch.tensor(d[k], device=layer.weight.device).float() for k in ("codes", "scale", "zero"))
+        if nested34:
+            s, z = s * 0.5, z * 2
         w = s.unsqueeze(-1) * (q.view(q.shape[0], s.shape[1], -1) - z.unsqueeze(-1))
         layer.weight.data = w.reshape(q.shape).to(layer.weight.dtype)
     for j in range(len(quant_inps)):

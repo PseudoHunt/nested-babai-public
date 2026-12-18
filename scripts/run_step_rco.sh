@@ -7,7 +7,7 @@ source "$(dirname "$0")/../env.sh"
 OUT=$(realpath -m "${1:-$NB_ROOT/results/step_rco}"); OPT=$NB_ROOT/scripts/step_options.json; NS=${NSAMPLES:-128}
 export NB_GPU_LOCK=${NB_GPU_LOCK:-/tmp/nb_gpu.lock}
 mkdir -p "$OUT"; cd "$NB_ROOT/turboboa"
-S=(--llm_path "$LLAMA_PATH" --w_bits 4 --group_size 128 --block_v --n_quant_rows 16 --consider_dX --adaptive_qparam --refine_qparam --qparam_comput Hessian --seed 0 --nsamples "$NS")
+S=(--llm_path "$LLAMA_PATH" --w_bits 4 --group_size ${GROUP:-128} --block_v --n_quant_rows 16 --consider_dX --adaptive_qparam --refine_qparam --qparam_comput Hessian --seed 0 --nsamples "$NS")
 NAME=$(basename "$LLAMA_PATH"); CALIB=cache/calib_${NAME%%-*}_wikitext2_${NS}_2048_0.cache
 if [ ! -f "$OUT/db/result.json" ]; then
   echo "[1/3] solving every layer at 5 step widths  $(date)"

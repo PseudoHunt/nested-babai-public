@@ -1,0 +1,17 @@
+eligible 473223187  mode huff  cap 3002624158  F 2966074235  B 36549923  sum(max(b,0)) 2333450861  sum(min(b,0)) 0
+price histogram (price: count) {3: 651145, 4: 100598260, 5: 302738306, 6: 69235476}
+init budget residual 3.2088415175676346
+Token indices sequence length is longer than the specified maximum sequence length for this model (252853 > 131072). Running this sequence through the model will result in indexing errors
+initial validation KL (deterministic) 0.22124887630343437 slack bits 11
+1 train KL 0.1762 soft budget residual -1.11 slack 11 k_r {3: 51559, 4: 3420533, 5: 4112903, 6: 358098} peak GB 18.52 46s/step
+5 train KL 0.1609 soft budget residual -1.093 slack 2 k_r {3: 51760, 4: 3450955, 5: 4098475, 6: 349741} peak GB 18.58 46s/step
+10 train KL 0.2091 soft budget residual 1.409 slack 10 k_r {3: 52120, 4: 3478324, 5: 4088853, 6: 339332} peak GB 18.58 46s/step
+15 train KL 0.1636 soft budget residual 0.841 slack 13 k_r {3: 51590, 4: 3486961, 5: 4087560, 6: 334916} peak GB 18.58 46s/step
+20 train KL 0.1685 soft budget residual -0.225 slack 10 k_r {3: 51091, 4: 3486174, 5: 4090982, 6: 332839} peak GB 18.58 46s/step
+25 train KL 0.1471 soft budget residual 1.622 slack 7 k_r {3: 50730, 4: 3478870, 5: 4096728, 6: 333101} peak GB 18.58 46s/step
+30 train KL 0.1318 soft budget residual 1.193 slack 6 k_r {3: 50062, 4: 3470466, 5: 4104511, 6: 332552} peak GB 18.58 46s/step
+35 train KL 0.1211 soft budget residual 0.989 slack 9 k_r {3: 49304, 4: 3456720, 5: 4114192, 6: 334027} peak GB 18.58 46s/step
+40 train KL 0.155 soft budget residual 0.701 slack 5 k_r {3: 48479, 4: 3443716, 5: 4124197, 6: 334772} peak GB 18.58 46s/step
+45 train KL 0.1537 soft budget residual -0.553 slack 11 k_r {3: 47592, 4: 3434790, 5: 4130832, 6: 335636} peak GB 18.58 46s/step
+50 train KL 0.1079 soft budget residual -1.696 slack 6 k_r {3: 46874, 4: 3421069, 5: 4139951, 6: 337544} peak GB 18.58 46s/step
+final validation KL 0.40477293729782104 requested refinements 7935635 bits used 36549915 of budget 36549923 slack 8

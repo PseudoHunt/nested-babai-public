@@ -1,0 +1,17 @@
+eligible 473223187  mode b1  cap None  F 0  B 9660411  sum(max(b,0)) 473223187  sum(min(b,0)) 0
+price histogram (price: count) {1: 473223187}
+init budget residual 0.0605244655162096
+Token indices sequence length is longer than the specified maximum sequence length for this model (252853 > 131072). Running this sequence through the model will result in indexing errors
+initial validation KL (deterministic) 0.22090219892561436 slack bits 0
+1 train KL 0.1677 soft budget residual 0.753 slack 0 k_r {1: 9660411} peak GB 18.52 61s/step
+5 train KL 0.151 soft budget residual 0.118 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+10 train KL 0.1826 soft budget residual -0.381 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+15 train KL 0.1159 soft budget residual 0.257 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+20 train KL 0.1799 soft budget residual 0.263 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+25 train KL 0.1892 soft budget residual 0.481 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+30 train KL 0.1209 soft budget residual -0.611 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+35 train KL 0.1186 soft budget residual 0.33 slack 0 k_r {1: 9660411} peak GB 18.58 62s/step
+40 train KL 0.1633 soft budget residual -0.281 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+45 train KL 0.1016 soft budget residual 0.671 slack 1 k_r {1: 9660410} peak GB 18.58 61s/step
+50 train KL 0.1345 soft budget residual 0.342 slack 0 k_r {1: 9660411} peak GB 18.58 61s/step
+final validation KL 0.3847130984067917 requested refinements 9660411 bits used 9660411 of budget 9660411 slack 0
