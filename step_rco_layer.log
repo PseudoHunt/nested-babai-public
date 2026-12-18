@@ -1,0 +1,31 @@
+[2/3] RCO search  Thu Dec 17 09:58:53 UTC 2026
+112 tensors, 112 units, 5 options; uniform ideal bpw {'x1.0': np.float64(3.815), 'x1.2': np.float64(3.596), 'x1.6': np.float64(3.203), 'x1.8': np.float64(3.039), 'x1.4': np.float64(3.389)}
+uniform x1.0 {'kl': 0.1571442000567913, 'ideal_bpw': 3.8149654927650913, 'huffman_bpw': 3.8348388682151664, 'code_entropy': 3.65870812645313}
+uniform x1.2 {'kl': 0.12470933655276895, 'ideal_bpw': 3.596415784491976, 'huffman_bpw': 3.6297596138099144, 'code_entropy': 3.4401584181800144}
+uniform x1.6 {'kl': 0.14024115540087223, 'ideal_bpw': 3.2026181538630056, 'huffman_bpw': 3.2595133452579894, 'code_entropy': 3.0463607875510443}
+uniform x1.8 {'kl': 0.18132479023188353, 'ideal_bpw': 3.0388671288450837, 'huffman_bpw': 3.09640942565326, 'code_entropy': 2.882609762533123}
+uniform x1.4 {'kl': 0.09952474618330598, 'ideal_bpw': 3.3885292412970065, 'huffman_bpw': 3.4274866467919844, 'code_entropy': 3.232271874985045}
+surrogate 151s
+DP-surrogate {'kl': 0.11184998275712132, 'ideal_bpw': 3.388478637052551, 'huffman_bpw': 3.430258819769169, 'code_entropy': 3.232221270740589}
+step 1 tau 0.970 KL 0.1063 budget err 0.0e+00 3s
+step 10 tau 0.736 KL 0.1150 budget err 0.0e+00 33s
+step 20 tau 0.541 KL 0.3324 budget err 0.0e+00 66s
+step 30 tau 0.398 KL 0.1912 budget err 5.1e-16 99s
+step 40 tau 0.293 KL 0.1260 budget err 0.0e+00 132s
+step 50 tau 0.215 KL 0.1391 budget err 5.1e-16 165s
+step 60 tau 0.158 KL 0.1272 budget err 5.1e-16 197s
+step 70 tau 0.117 KL 0.1063 budget err 5.1e-16 230s
+step 80 tau 0.086 KL 0.1028 budget err 5.1e-16 263s
+step 90 tau 0.063 KL 0.1274 budget err 0.0e+00 295s
+step 100 tau 0.046 KL 0.3548 budget err 0.0e+00 327s
+step 110 tau 0.034 KL 0.1033 budget err 0.0e+00 359s
+step 120 tau 0.025 KL 0.1164 budget err 5.1e-16 391s
+step 130 tau 0.018 KL 0.1038 budget err 0.0e+00 423s
+step 140 tau 0.014 KL 0.1148 budget err 0.0e+00 455s
+step 150 tau 0.010 KL 0.1027 budget err 0.0e+00 487s
+RCO {'kl': 0.10971162468194962, 'ideal_bpw': 3.3835017578706483, 'huffman_bpw': 3.4246142003042945, 'code_entropy': 3.2272443915586875}
+dp_surrogate units per option {'x1.0': 8, 'x1.2': 16, 'x1.6': 26, 'x1.8': 21, 'x1.4': 41}
+rco units per option {'x1.0': 12, 'x1.2': 13, 'x1.6': 20, 'x1.8': 32, 'x1.4': 35}
+[3/3] final quantization  Thu Dec 17 10:10:48 UTC 2026
+step-width RCO         wiki2 10.943  c4-new 17.401  code entropy 3.227  ideal 3.383  Huffman 3.425
+to beat (1.4x step)    wiki2 10.943  c4-new 17.361  code entropy 3.232  ideal 3.389  Huffman 3.427

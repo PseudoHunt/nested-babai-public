@@ -13,6 +13,8 @@ FP16: wiki2 9.751, c4-new 14.021.
 | `local_w4_rtn_s0` | 4-bit, RTN scales (no search) | 11.091 | 19.336 | 3.618 | 3.775 | 3.801 |
 | `local_w4_step1.4_s0` | 4-bit, searched scales widened 1.4x | 10.943 | 17.361 | 3.232 | 3.389 | 3.427 |
 | `local_w4_ra1.36_s0` | 4-bit, 1.36x step + bit-counting nested rule | 10.988 | 17.590 | 3.227 | 3.383 | 3.422 |
+| `step_rco/final` | 4-bit, step-width RCO over 256-row blocks (5 widths, budget = 1.4x entropy) | 10.877 | 17.376 | 3.223 | 3.380 | 3.421 |
+| `step_rco_layer/final` | 4-bit, step-width RCO over whole layers | 10.943 | 17.401 | 3.227 | 3.383 | 3.425 |
 | `w4_s0` (earlier run, A100) | 4-bit, searched scales | 10.224 | 15.428 | 3.718 | 3.875 | 3.902 |
 
 Notes
@@ -22,3 +24,4 @@ Notes
 - One seed per run; small PPL differences (a few hundredths) are not conclusive.
 - `local_rco_nested_s0` had the 8% nested run's ideal bpw (3.315) as its budget. Search used wikitext2 train text only (`search_log.txt`).
   It is not at equal entropy with the 1.4x step run (3.152 vs 3.232).
+- Step-width RCO (2026-12-17, same A30): see "Results" in `STEP_RCO.md`. Held-out KL is higher than uniform 1.4x for both variants, so the wiki2 gain of the block variant is not supported by the search metric.

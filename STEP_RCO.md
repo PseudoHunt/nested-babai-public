@@ -51,3 +51,21 @@ If `RCO` is not below `uniform x1.4` on KL in `search.log`, do not expect a PPL 
 - `NB_GPU_LOCK=<file>`: runs sharing one GPU take turns on the memory-heavy Hessian stage (about 16 GB).
 
 Tested end to end on a tiny random Llama; the full Llama-3.2-1B run has not been done yet.
+
+## Results (Llama-3.2-1B, A30, calibration seed 0, 2026-12-17)
+Same device and settings as `results/LOW_ENTROPY.md`. One seed, so differences of a few hundredths of PPL are not conclusive.
+
+| run | KL (held-out wikitext2 train) | wiki2 | c4-new | code entropy | ideal bpw | Huffman bpw |
+|---|---|---|---|---|---|---|
+| uniform 1.4x (`local_w4_step1.4_s0`) | 0.0995 | 10.943 | 17.361 | 3.232 | 3.389 | 3.427 |
+| RCO, 256-row blocks (`results/step_rco/`) | 0.1041 | 10.877 | 17.376 | 3.223 | 3.380 | 3.421 |
+| RCO, whole layers (`results/step_rco_layer/`) | 0.1097 | 10.943 | 17.401 | 3.227 | 3.383 | 3.425 |
+| DP-surrogate, 256-row blocks | 0.1154 | not run | not run | 3.229 | 3.385 | 3.426 |
+
+- **Gate failed.** `STEP_RCO.md` says to expect no PPL gain if RCO is not below uniform x1.4 on KL. Neither RCO variant is: 0.1041 (blocks) and 0.1097 (layers) against 0.0995.
+- **Blocks:** wiki2 improves by 0.066 at slightly lower rate, but KL and c4-new do not agree (c4-new is 0.015 worse). Treat as noise-level until replicated on seeds 1 and 2.
+- **Whole layers:** wiki2 equal to uniform 1.4x, c4-new 0.040 worse. No gain.
+- **Search noise:** the RCO KL on the 16 held-out windows jumped between about 0.095 and 0.35 across steps, even at low temperature, so the final pick is partly luck. The held-out windows are the last 16 calibration windows, which the Hessians have already seen.
+- **Choices (blocks):** 1.0x 98, 1.2x 194, 1.4x 495, 1.6x 342, 1.8x 343 of 1472 blocks. Layers: 12 / 13 / 35 / 20 / 32 of 112 tensors.
+- Uniform widths on KL: 1.4x is best (0.0995); 1.2x 0.1247, 1.6x 0.1402, 1.0x 0.1571, 1.8x 0.1813.
+- Timing: stage 1 (5 widths x 112 tensors) took 63 min, search 20 min, final model about 25 min each. Whole-layer reused the solved layers.
